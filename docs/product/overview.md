@@ -6,16 +6,18 @@ Un espacio compartido entre el propietario (o quien administra) y el inquilino d
 
 ## Para quién
 
-- **Segmento principal (paga):** propietarios con 2 a 5 departamentos en alquiler que hoy los administran ellos mismos, sin inmobiliaria.
-- **Segmento secundario (paga):** inmobiliarias chicas que administran alquileres de terceros, y los dueños que hoy les pagan para no tener contacto con el inquilino.
+- **Segmento principal (paga):** propietarios con 2 a 5 unidades en Argentina que administran solos sus alquileres, sin inmobiliaria.
+- **Segundo track (paga, se valida después):** inmobiliarias chicas en Argentina que administran alquileres de terceros, y los dueños que hoy les pagan para no tener contacto con el inquilino. Lo tratamos como un track separado, que se valida después del segmento principal, para no mezclar señales de problema, precio y ciclo de venta.
 - **El otro lado (usa, no paga):** el inquilino.
 
 ## Creencias no verificadas
 
 Ordenadas por impacto × incertidumbre. La primera es la próxima a atacar. Todavía no hay entrevistas: todo lo que sigue es supuesto.
 
-1. [product] [value] La mayoría de los propietarios con 2 a 5 unidades que administran solos tuvo en el último año al menos un error con costo concreto (un ajuste aplicado tarde o mal calculado, una discusión con el inquilino por el monto, un mes que no saben si está pago, servicios impagos al final del contrato) y lo vive como un problema que quiere resolver, no como un costo normal de alquilar.
-2. [product] [value] Si el propietario se lo pide, el inquilino deja WhatsApp y usa el espacio compartido para ver el monto actualizado, subir comprobantes y pedir arreglos. Si el inquilino sigue mandando todo por WhatsApp, el propietario abandona el producto.
-3. [product] [viability] El propietario que administra solo pagaría alrededor del 2,5% del alquiler por unidad y por mes (unos $15.000 con un alquiler de $600.000), aunque lo compare con su Excel gratis y no con el 4% a 6% de una inmobiliaria.
-4. [product] [value] El aumento calculado con el índice oficial y avisado solo al inquilino es lo que hace cambiar al propietario: lo elige antes que ver el estado de los pagos o registrar arreglos, y alcanza para que acepte el trabajo de cargar sus contratos y confiarle sus datos a una app nueva.
-5. [product] [viability] Una inmobiliaria chica pagaría un precio fijo por contrato y por mes, entre $4.000 y $8.000 según el tramo (entre 0,7% y 1,3% del alquiler), para ahorrar horas de administración y reclamos.
+**Error con costo:** cualquiera de estos casos en un contrato: un aumento no cobrado o cobrado tarde por al menos un mes; un monto en discusión que requirió 3 o más intercambios; un mes sin poder confirmar si estaba pago; servicios o expensas impagas al final del contrato; o 2 horas o más en un mes resolviendo un tema del alquiler.
+
+1. [product] [value] La mayoría de los propietarios con 2 a 5 unidades en Argentina que administran solos tuvo en el último año al menos un error con costo (según la definición de arriba) y lo vive como un problema que quiere resolver, no como un costo normal de alquilar.
+2. [product] [value] Cuando usan el espacio compartido con su inquilino, los propietarios con 2 a 5 unidades en Argentina que administran solos dedican al menos 50% menos de mensajes y recordatorios a coordinar pagos, aumentos y arreglos.
+3. [product] [viability] Los propietarios con 2 a 5 unidades en Argentina que administran solos pagarían alrededor del 2,5% del alquiler por unidad y por mes (unos $15.000 con un alquiler de $600.000), aunque lo comparen con su Excel gratis y no con el 4% a 6% de una inmobiliaria.
+4. [product] [value] Para los propietarios con 2 a 5 unidades en Argentina que administran solos, el aumento calculado con el índice oficial y avisado solo es la razón principal para cambiar, por encima del estado de pagos o los arreglos.
+5. (Segundo track) [product] [viability] Las inmobiliarias chicas en Argentina que administran alquileres de terceros pagarían un precio fijo por contrato y por mes, entre $4.000 y $8.000 según el tramo (entre 0,7% y 1,3% del alquiler), para ahorrar horas de administración y reclamos.
