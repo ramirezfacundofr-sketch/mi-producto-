@@ -10,6 +10,10 @@ Un espacio compartido entre el propietario (o quien administra) y el inquilino d
 - **Segundo track (paga, se valida después):** inmobiliarias chicas en Argentina que administran alquileres de terceros, y los dueños que hoy les pagan para no tener contacto con el inquilino. Lo tratamos como un track separado, que se valida después del segmento principal, para no mezclar señales de problema, precio y ciclo de venta.
 - **El otro lado (usa, no paga):** el inquilino.
 
+## Resultado de negocio
+
+Ingresos, medidos como **unidades pagas activas a los 3 meses**. Se cobra por unidad; los 3 meses dejan que el aumento y el ciclo de pagos se repitan al menos una vez, para medir problema resuelto y no curiosidad.
+
 ## Creencias no verificadas
 
 Ordenadas por impacto × incertidumbre. La primera es la próxima a atacar. Todavía no hay entrevistas: todo lo que sigue es supuesto.
@@ -17,7 +21,9 @@ Ordenadas por impacto × incertidumbre. La primera es la próxima a atacar. Toda
 **Error con costo:** cualquiera de estos casos en un contrato: un aumento no cobrado o cobrado tarde por al menos un mes; un monto en discusión que requirió 3 o más intercambios; un mes sin poder confirmar si estaba pago; servicios o expensas impagas al final del contrato; o 2 horas o más en un mes resolviendo un tema del alquiler.
 
 1. [product] [value] La mayoría de los propietarios con 2 a 5 unidades en Argentina que administran solos tuvo en el último año al menos un error con costo (según la definición de arriba) y lo vive como un problema que quiere resolver, no como un costo normal de alquilar.
-2. [product] [value] Cuando usan el espacio compartido con su inquilino, los propietarios con 2 a 5 unidades en Argentina que administran solos dedican al menos 50% menos de mensajes y recordatorios a coordinar pagos, aumentos y arreglos.
-3. [product] [viability] Los propietarios con 2 a 5 unidades en Argentina que administran solos pagarían alrededor del 2,5% del alquiler por unidad y por mes (unos $15.000 con un alquiler de $600.000), aunque lo comparen con su Excel gratis y no con el 4% a 6% de una inmobiliaria.
-4. [product] [value] Para los propietarios con 2 a 5 unidades en Argentina que administran solos, el aumento calculado con el índice oficial y avisado solo es la razón principal para cambiar, por encima del estado de pagos o los arreglos.
-5. (Segundo track) [product] [viability] Las inmobiliarias chicas en Argentina que administran alquileres de terceros pagarían un precio fijo por contrato y por mes, entre $4.000 y $8.000 según el tramo (entre 0,7% y 1,3% del alquiler), para ahorrar horas de administración y reclamos.
+2. [opportunity: errores-con-costo-del-alquiler] [viability] La mayoría de los errores con costo de los propietarios con 2 a 5 unidades en Argentina que administran solos ocurre en momentos que se repiten durante el contrato (cada aumento, cada mes de pago), y no solo al firmar o al terminar.
+3. [product] [value] Cuando usan el espacio compartido con su inquilino, los propietarios con 2 a 5 unidades en Argentina que administran solos dedican al menos 50% menos de mensajes y recordatorios a coordinar pagos, aumentos y arreglos.
+4. [product] [viability] Los propietarios con 2 a 5 unidades en Argentina que administran solos pagarían alrededor del 2,5% del alquiler por unidad y por mes (unos $15.000 con un alquiler de $600.000), aunque lo comparen con su Excel gratis y no con el 4% a 6% de una inmobiliaria.
+5. [product] [value] Para los propietarios con 2 a 5 unidades en Argentina que administran solos, el aumento calculado con el índice oficial y avisado solo es la razón principal para cambiar, por encima del estado de pagos o los arreglos.
+6. [opportunity: errores-con-costo-del-alquiler] [value] Al menos la mitad de los propietarios con 2 a 5 unidades en Argentina que administran solos tiene en su cartera contratos con dos o más fórmulas o frecuencias de ajuste distintas.
+7. (Segundo track) [product] [viability] Las inmobiliarias chicas en Argentina que administran alquileres de terceros pagarían un precio fijo por contrato y por mes, entre $4.000 y $8.000 según el tramo (entre 0,7% y 1,3% del alquiler), para ahorrar horas de administración y reclamos.
