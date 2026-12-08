@@ -3,7 +3,7 @@
 > "Pago como puedo, pero pago. Lo que no quiero es que el dueño tenga una app para apretarme."
 
 - **Role:** empleado de comercio, casado con dos hijos, inquilino de un 3 ambientes de un propietario particular
-- **Type:** secondary
+- **Type:** secondary (de borde: solo cuenta si hay una superficie para el inquilino; hoy el espacio compartido está aparcado)
 - **Age range:** 40–48
 - **Location:** Quilmes, conurbano bonaerense
 - **Industry:** comercio minorista

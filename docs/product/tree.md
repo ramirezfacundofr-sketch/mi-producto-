@@ -1,5 +1,5 @@
 # Alquileres en orden — árbol de producto
-generated: 2026-12-07 20:26 · rebuilt from the files, never edited by hand
+generated: 2026-12-07 21:40 · rebuilt from the files, never edited by hand
 
 **Resultado:** unidades pagas activas a los 3 meses
 
