@@ -1,0 +1,18 @@
+# Alquileres en orden — árbol de producto
+generated: 2026-12-07 20:26 · rebuilt from the files, never edited by hand
+
+**Resultado:** unidades pagas activas a los 3 meses
+
+## Oportunidades
+
+- **Oportunidad: errores con costo por perder el control del alquiler** · `framed` · [brief](opportunities/errores-con-costo-del-alquiler/brief.md)
+  - Creencias: 0 confirmadas · 0 contradichas o debilitadas · 2 sin verificar
+  - Soluciones: not explored
+  - Tests: none
+
+## Lo que muestra el árbol
+
+- 0 features: 0 cuelgan de una oportunidad framed, 0 de una minimal, 0 de ninguna
+- 0 features construidas sobre una creencia riesgosa que nadie testeó
+- 0 pedidos vencidos sin nada registrado en qué pasó
+- 0 oportunidades con evidencia detrás y sin soluciones comparadas
