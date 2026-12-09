@@ -1,0 +1,132 @@
+---
+created: 2026-12-09 20:49
+status: draft
+opportunity: errores-con-costo-del-alquiler
+beliefs: 1, 6, 8 (numeración de docs/product/overview.md al 2026-12-09)
+---
+
+# Encuesta: cómo administran sus alquileres los dueños que lo hacen solos
+
+- **Objetivos de aprendizaje:**
+  - **G1. Frecuencia de errores con costo.** Cuántos dueños del segmento tuvieron en los últimos 12 meses cada uno de los cinco casos de *error con costo* del overview (creencia 1, primera mitad; la segunda mitad, si lo viven como problema, queda para las entrevistas). Decide: seguir con la oportunidad, reencuadrarla o descartarla.
+  - **G2. Fórmulas de ajuste en la cartera.** Cuántos dueños siguen dos o más índices o frecuencias de ajuste distintas en sus contratos vigentes (creencia 6). Decide: si se sostiene el "por qué ahora" o la oportunidad pierde urgencia.
+  - **G4. Herramientas gratuitas.** Qué usan hoy para llevar el control y en qué relación están con apps gratuitas como Rents: no las conocen, las conocen y no las probaron, las probaron y las dejaron, las usan (creencia 8). Decide: si el problema es de producto o de distribución, y arma los tres grupos del screener de entrevistas.
+  - (G3, qué sub-problema pesa más y cuándo pasa, quedó fuera de esta encuesta por decisión del equipo.)
+- **Respondentes:** propietarios en Argentina con 2 a 5 unidades en alquiler tradicional que administran sin inmobiliaria (segmento del brief; persona primaria: Adriana Molina). Los que administran las unidades de un familiar (caso Florencia Ledesma) siguen, marcados como **borde**, y se analizan aparte. Los que tienen algunas unidades con inmobiliaria siguen, marcados como **mixto**.
+- **Uso principal:** con menos de 30 dueños alcanzables, los resultados son **direccionales**. El valor principal es reclutar la ronda de entrevistas sobre herramientas gratuitas (agenda del brief, primera fila).
+- **Duración estimada:** 3 de screening + 9 preguntas + 3 de opt-in, ~5 min.
+
+## Screening
+
+S1. ¿Tenés hoy departamentos, casas o locales alquilados con alquiler tradicional (no temporario)? [opción única]
+   - Sí, son míos (solo/a o con mi pareja)
+   - No son míos: son de un familiar y yo me ocupo de administrarlos → continúa, marcado **borde**
+   - No → fin de la encuesta
+   > Goal: screening del segmento; separa el caso familiar de borde.
+
+S2. ¿Cuántas unidades alquiladas hay hoy en total? [opción única]
+   - 1 → fin de la encuesta
+   - 2
+   - 3
+   - 4
+   - 5
+   - 6 o más → fin de la encuesta
+   > Goal: screening del segmento (2 a 5 unidades).
+
+S3. ¿Quién se ocupa del día a día de esos alquileres (cobrar, aumentos, arreglos)? [opción única]
+   - Yo (o alguien de mi familia), sin inmobiliaria
+   - Una inmobiliaria en algunas y yo en otras → continúa, marcado **mixto**
+   - Una inmobiliaria en todas → fin de la encuesta
+   - Otro: ____
+   > Goal: screening del segmento (administra solo, sin inmobiliaria).
+
+## Preguntas
+
+Q1. ¿Con qué llevás hoy el control de tus alquileres (pagos, aumentos, vencimientos)? Marcá todas las que uses. [opción múltiple]
+   - Planilla (Excel o Google Sheets)
+   - Cuaderno o libreta
+   - Notas del celular
+   - Los chats de WhatsApp
+   - Una app o sistema para alquileres (¿cuál?): ____
+   - Nada en particular, lo llevo en la cabeza
+   - Otro: ____
+   > Goal: G4 (alternativa actual; el que ya usa una app no es candidato al grupo "no la conoce").
+
+Q2. ¿Cómo te pagan el alquiler tus inquilinos? Marcá todas las formas que se usen hoy. [opción múltiple]
+   - Transferencia a mi cuenta
+   - Transferencia a la cuenta de otra persona (pareja, familiar)
+   - Transferencia desde una cuenta que no es la del inquilino (pareja, familiar, billetera de otro)
+   - Efectivo
+   - Otro: ____
+   > Goal: G1 (corte: de dónde viene el "mes sin poder confirmar si está pago").
+
+Q3. En tus contratos vigentes, ¿con qué se actualiza el monto? Marcá todas las que aparezcan, aunque sea en un solo contrato. [opción múltiple]
+   - ICL (Índice de Contratos de Locación)
+   - IPC (inflación)
+   - Otro índice (por ejemplo, CAC o salarios)
+   - Montos fijos con los aumentos ya escritos en el contrato
+   - En dólares
+   - Algún contrato no tiene una actualización definida
+   - No sé, tendría que fijarme
+   > Goal: G2 (dos o más opciones marcadas = dos o más fórmulas en la cartera).
+
+Q4. En tus contratos vigentes, ¿cada cuánto se actualiza el monto? Marcá todas las que aparezcan, aunque sea en un solo contrato. [opción múltiple]
+   - Todos los meses
+   - Cada 3 meses
+   - Cada 4 meses
+   - Cada 6 meses
+   - Una vez al año
+   - No sé, tendría que fijarme
+   > Goal: G2 (dos o más frecuencias = dos o más fórmulas en la cartera; junto con Q3 da una cota mínima de fórmulas distintas por dueño). "No sé" también es un hallazgo.
+
+Q5. En los últimos 12 meses, ¿te pasó alguna de estas situaciones en alguno de tus alquileres? [matriz, una respuesta por fila]
+   Columnas: No · Sí, una vez · Sí, dos veces o más · No me acuerdo · No aplica
+   - a. Un aumento que cobraste con un mes o más de atraso, o que no llegaste a cobrar
+   - b. Un monto (alquiler, expensas, un arreglo) que hubo que aclarar con el inquilino en 3 o más mensajes o llamadas
+   - c. Un mes en el que no pudiste confirmar si el alquiler estaba pago
+   - d. Al terminar un contrato, quedaron servicios o expensas sin pagar (si no terminó ningún contrato, marcá "No aplica")
+   - e. Un mes en el que le dedicaste 2 horas o más a resolver un tema del alquiler
+   > Goal: G1 (los cinco casos de *error con costo* del overview, con sus umbrales; el texto evita la palabra "error" para no culpar al dueño y que no sub-reporte).
+
+Q6. ¿Cuál de estas frases describe mejor tu experiencia con apps para administrar alquileres, como Rents? [opción única]
+   - No conozco ninguna
+   - Conozco alguna, pero nunca la probé
+   - Probé alguna y la dejé de usar
+   - Uso una hoy
+   - Otro: ____
+   > Goal: G4 (cuánto es desconocimiento y cuánto es abandono; define los tres grupos del screener: no la conoce / la conoce y no la probó / la probó y la dejó).
+
+Q7. (Solo si marcó "Sí" en alguna fila de Q5.) Contanos la última de esas situaciones: qué pasó y qué te costó, en plata o en tiempo. [abierta, opcional]
+   > Goal: G1 (tamaño del costo; además marca a los candidatos más ricos para la entrevista sobre el último error).
+
+Q8. ¿En qué provincia y ciudad están tus alquileres? [abierta corta]
+   > Goal: corte AMBA / interior (los datos de ajuste del research son del AMBA); confirma Argentina.
+
+Q9. ¿Qué edad tenés? [opción única]
+   - Menos de 35 · 35 a 49 · 50 a 64 · 65 o más · Prefiero no decirlo
+   > Goal: corte por edad (el brief pide contrastar un dueño mayor con poco manejo digital); también muestra el sesgo de la red personal.
+
+## Screening + opt-in (reclutamiento para entrevistas)
+
+R1. ¿Trabajás en una inmobiliaria, en administración de propiedades o en una empresa de software para alquileres? [sí / no]
+   → no es candidato si **sí**. Tampoco son candidatos los marcados **borde** en S1 ni los que respondieron "Uso una hoy" en Q6 sin haber marcado "Sí" en Q5 (no hay problema que explorar).
+   > Goal: reclutamiento. Perfil de entrevista: dueño del segmento que decide él mismo, repartido en los tres grupos de Q6.
+
+R2. ¿Aceptarías una charla de 30 minutos, por videollamada o teléfono, sobre cómo administrás tus alquileres? No vendemos nada. [sí / no]
+   > Goal: reclutamiento.
+
+R3. (Solo si dijo que sí.) ¿Cómo te contactamos? Nombre y WhatsApp o mail. Lo usamos solo para coordinar la charla. [abierta, opcional]
+   > Goal: reclutamiento. Dato personal (Ley 25.326): no se comparte y se borra después de la ronda de entrevistas.
+
+## Distribución
+
+| Canal | A quién llega y su sesgo | Alcance aprox. | Link |
+|---|---|---|---|
+| Red personal (mensaje directo por WhatsApp) | Dueños del segmento que conocés. Sobre-representa gente parecida a vos (edad, ciudad, manejo digital) y gente que responde para ayudarte: tiende a sub-reportar problemas y a conocer menos herramientas. | menos de 10 | link `canal=red` |
+| Referidos de la red personal (cada contacto reenvía a otro dueño) | Dueños a un paso de tu red: algo más diversos, mismo sesgo regional. | unknown | link `canal=referido` (se manda junto con el de la red, aparte, "para reenviar") |
+| Grupos de Facebook de dueños que alquilan directo: **{nombre del grupo 1}**, **{nombre del grupo 2}** (uno de AMBA y uno del interior; pedir permiso al admin antes de publicar) | Dueños que no te conocen, de otras ciudades y edades. Sobre-representa a quien tiene un conflicto activo y a los más digitales; mezcla inquilinos e inmobiliarias, que el screening corta. | unknown | un link por grupo: `canal=fb-{grupo}` |
+
+- **n objetivo:** 20 respuestas que pasen el screening (direccional; menos de 30, así que nada se lee como porcentaje del segmento) y **8 opt-ins** de candidatos válidos, con al menos 2 en cada grupo de Q6 (no la conoce / la conoce y no la probó / la probó y la dejó).
+- **Primera revisión:** lunes 2026-12-21.
+- **Cierre:** abierta hasta llegar a 20 calificadas y 8 opt-ins.
+- **¿Alcanza?** No está garantizado. La red personal da como mucho unas 5 a 8 respuestas calificadas; el resto depende de los referidos y de Facebook, los dos `unknown`. Si el 21/12 hay menos de 10 calificadas, sumar un tercer canal: mensaje a dueños que publican "dueño directo" en Zonaprop, Argenprop o Mercado Libre (sesgo: solo los que hoy buscan inquilino, cerca del inicio o fin de un contrato).
