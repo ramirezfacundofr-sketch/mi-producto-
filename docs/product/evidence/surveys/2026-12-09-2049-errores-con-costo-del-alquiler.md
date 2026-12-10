@@ -51,7 +51,7 @@ Q1. ¿Con qué llevás hoy el control de tus alquileres (pagos, aumentos, vencim
    - Una app o sistema para alquileres (¿cuál?): ____
    - Nada en particular, lo llevo en la cabeza
    - Otro: ____
-   > Goal: G4 (alternativa actual; el que ya usa una app no es candidato al grupo "no la conoce").
+   > Goal: G4 (alternativa actual: separa a quien usa planilla, WhatsApp, papel o nada de quien usa una app). Uso en la decisión: se cruza con Q5 para ver si algún workaround se asocia con más o menos errores con costo; si no se usa en ese cruce, sobra.
 
 Q2. ¿Cómo te pagan el alquiler tus inquilinos? Marcá todas las formas que se usen hoy. [opción múltiple]
    - Transferencia a mi cuenta
@@ -130,5 +130,9 @@ R3. (Solo si dijo que sí.) ¿Cómo te contactamos? Nombre y WhatsApp o mail. Lo
 - **Formulario:** Google Forms, creado con el script `encuesta-google-forms.gs` de los archivos del proyecto. En el formulario, Q7 va justo después de Q5 para que la abierta quede pegada a la matriz; la numeración de este archivo no cambia. Links por canal generados el 2026-12-09 (en la tabla). Antes de analizar, anotar acá la fecha en que se publicó cada uno.
 - **n objetivo:** 20 respuestas que pasen el screening (direccional; menos de 30, así que nada se lee como porcentaje del segmento) y **8 opt-ins** de candidatos válidos, con variedad en Q5 (ver el orden de prioridad en la guía de entrevista).
 - **Primera revisión:** lunes 2026-12-21.
+- **Plan de análisis (del feedback del curso, 2026-12-09):**
+  - G2: segmentar Q3 y Q4 por tipo de índice y por frecuencia, y cruzarlos con Q5 para ver si algún esquema se asocia con más errores con costo. Ayuda a priorizar sub-problemas.
+  - G2 y 2027: la encuesta solo da la foto de hoy. Si el "por qué ahora" se sostiene después de 2026 se ancla en fuentes regulatorias y contractuales y en series históricas (research de mercado), no en la encuesta.
+  - Mantener la traza objetivo ↔ preguntas (G1: Q5 y Q7; G2: Q3 y Q4; G4: Q1 y Q6) para decidir si los resultados salen mixtos.
 - **Cierre:** abierta hasta llegar a 20 calificadas y 8 opt-ins.
-- **¿Alcanza?** No está garantizado. La red personal da como mucho unas 5 a 8 respuestas calificadas; el resto depende de los referidos y de Facebook, los dos `unknown`. Si el 21/12 hay menos de 10 calificadas, sumar un tercer canal: mensaje a dueños que publican "dueño directo" en Zonaprop, Argenprop o Mercado Libre (sesgo: solo los que hoy buscan inquilino, cerca del inicio o fin de un contrato).
+- **¿Alcanza?** No está garantizado. La red personal da como mucho unas 5 a 8 respuestas calificadas; el resto depende de los referidos y de Facebook, los dos `unknown`. Canal offline sugerido por el feedback, para dueños que llevan todo en papel: administradores de consorcio o contadores de barrio que les reenvíen la encuesta o les pasen el contacto (link propio, `canal=offline`, a generar con el formulario). Si el 21/12 hay menos de 10 calificadas, sumar además un canal más: mensaje a dueños que publican "dueño directo" en Zonaprop, Argenprop o Mercado Libre (sesgo: solo los que hoy buscan inquilino, cerca del inicio o fin de un contrato).

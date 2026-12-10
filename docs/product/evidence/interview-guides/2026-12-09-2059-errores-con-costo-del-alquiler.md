@@ -32,6 +32,7 @@ A1. Contame un poco de tus alquileres: cuántas unidades tenés, desde cuándo a
 
 A2. ¿Cómo es un mes típico con los alquileres? ¿Qué cosas tenés que hacer y cuándo?
    - Sondeos: ¿dónde lo anotás? ¿Cuánto tiempo te lleva en un mes normal?
+   - Si responde en abstracto ("y, lo normal"), anclar: "Contame el mes pasado: ¿qué hiciste con los alquileres y cuándo?"
    > Objetivo: contexto para E3 y E4; línea de base de un mes "sin problemas".
 
 ## Cuerpo
@@ -104,10 +105,11 @@ Agradecer. No hay incentivo: ofrecer mandarle un resumen de lo que aprendimos, s
 Candidatos válidos: pasan el screening de la encuesta, no están marcados **borde** en S1 y respondieron **no** en R1. Como mucho uno marcado **mixto** en S3 (sirve de contraste con la inmobiliaria para E2).
 
 Orden de prioridad (primero los que contradicen una creencia, porque enseñan más):
-1. Marcaron "Sí" en Q5-d (servicios o expensas al final del contrato) y "No" en Q5-a y Q5-c: contradicen la creencia 2.
-2. Marcaron "No" en Q5-a (aumentos) y "Sí" en Q5-b o Q5-c: contradicen la creencia 5.
-3. Marcaron "No" en todas las filas de Q5: contradicen la creencia 1. Uno o dos como mucho; sirven para E2 (qué hacen distinto) más que para E3.
-4. Marcaron "Sí, dos veces o más" en Q5-a o Q5-c y contaron un caso en Q7: confirman. Completan la muestra.
+1. Marcaron algún "Sí" en Q5 (filas a a d) y "No, nunca busqué" en Q6: tuvieron el error y no hicieron nada para evitarlo. Son los que más pueden contradecir la creencia principal (1, segunda mitad: lo vive como problema).
+2. Marcaron "Sí" en Q5-d (servicios o expensas al final del contrato) y "No" en Q5-a y Q5-c: contradicen la creencia 2.
+3. Marcaron "No" en Q5-a (aumentos) y "Sí" en Q5-b o Q5-c: contradicen la creencia 5.
+4. Marcaron "No" en todas las filas de Q5: contradicen la creencia 1. Uno o dos como mucho; sirven para E2 (qué hacen distinto) más que para E3.
+5. Marcaron "Sí, dos veces o más" en Q5-a o Q5-c y contaron un caso en Q7: confirman. Completan la muestra.
 
 Dentro de cada grupo, buscar variedad: edad (Q9), AMBA e interior (Q8) y una o varias fórmulas de ajuste (Q3, Q4).
 
