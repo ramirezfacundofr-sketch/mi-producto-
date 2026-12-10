@@ -125,8 +125,9 @@ R3. (Solo si dijo que sí.) ¿Cómo te contactamos? Nombre y WhatsApp o mail. Lo
 |---|---|---|---|
 | Red personal (mensaje directo por WhatsApp) | Dueños del segmento que conocés. Sobre-representa gente parecida a vos (edad, ciudad, manejo digital) y gente que responde para ayudarte: tiende a sub-reportar problemas y a conocer menos herramientas. | menos de 10 | link `canal=red` |
 | Referidos de la red personal (cada contacto reenvía a otro dueño) | Dueños a un paso de tu red: algo más diversos, mismo sesgo regional. | unknown | link `canal=referido` (se manda junto con el de la red, aparte, "para reenviar") |
-| Grupos de Facebook de dueños que alquilan directo: **{nombre del grupo 1}**, **{nombre del grupo 2}** (uno de AMBA y uno del interior; pedir permiso al admin antes de publicar) | Dueños que no te conocen, de otras ciudades y edades. Sobre-representa a quien tiene un conflicto activo y a los más digitales; mezcla inquilinos e inmobiliarias, que el screening corta. | unknown | un link por grupo: `canal=fb-{grupo}` |
+| Grupo de Facebook **ALQUILER DUEÑO DIRECTO** (pedir permiso al admin antes de publicar) | Dueños que no te conocen, de otras ciudades y edades. Sobre-representa a quien tiene un conflicto activo y a los más digitales; mezcla inquilinos e inmobiliarias, que el screening corta. Falta un segundo grupo del interior si el primero no alcanza. | unknown | link `canal=fb-alquiler-dueno-directo` |
 
+- **Formulario:** Google Forms, creado con el script `encuesta-google-forms.gs` de los archivos del proyecto. En el formulario, Q7 va justo después de Q5 para que la abierta quede pegada a la matriz; la numeración de este archivo no cambia. Links por canal: pendientes de publicar.
 - **n objetivo:** 20 respuestas que pasen el screening (direccional; menos de 30, así que nada se lee como porcentaje del segmento) y **8 opt-ins** de candidatos válidos, con variedad en Q5 (ver el orden de prioridad en la guía de entrevista).
 - **Primera revisión:** lunes 2026-12-21.
 - **Cierre:** abierta hasta llegar a 20 calificadas y 8 opt-ins.
