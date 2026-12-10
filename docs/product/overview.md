@@ -16,7 +16,7 @@ Ingresos, medidos como **unidades pagas activas a los 3 meses**. Se cobra por un
 
 ## Creencias no verificadas
 
-Ordenadas por impacto × incertidumbre. La próxima a atacar es la 8 (por qué no usan herramientas gratuitas como Rents), junto con la 1, como indica la agenda de la oportunidad. Todavía no hay entrevistas: todo lo que sigue es supuesto.
+Ordenadas por impacto × incertidumbre. La próxima a atacar es la 1 (si el error con costo existe y se vive como problema): si es falsa, el resto no importa. La 8 (herramientas gratuitas) baja de prioridad: solo importa si la 1 se sostiene. Mientras tanto se escucha como señal en la encuesta y en las entrevistas, sin nombrar marcas. La competencia real hoy es el workaround (Excel, WhatsApp, la memoria del dueño), no una app en particular. Todavía no hay entrevistas: todo lo que sigue es supuesto.
 
 **Error con costo:** cualquiera de estos casos en un contrato: un aumento no cobrado o cobrado tarde por al menos un mes; un monto en discusión que requirió 3 o más intercambios; un mes sin poder confirmar si estaba pago; servicios o expensas impagas al final del contrato; o 2 horas o más en un mes resolviendo un tema del alquiler.
 
@@ -27,4 +27,4 @@ Ordenadas por impacto × incertidumbre. La próxima a atacar es la 8 (por qué n
 5. [product] [value] Para los propietarios con 2 a 5 unidades en Argentina que administran solos, el aumento calculado con el índice oficial y avisado solo es la razón principal para cambiar, por encima del estado de pagos o los arreglos.
 6. [opportunity: errores-con-costo-del-alquiler] [value] Al menos la mitad de los propietarios con 2 a 5 unidades en Argentina que administran solos tiene en su cartera contratos con dos o más fórmulas o frecuencias de ajuste distintas.
 7. (Segundo track) [product] [viability] Las inmobiliarias chicas en Argentina que administran alquileres de terceros pagarían un precio fijo por contrato y por mes, entre $4.000 y $8.000 según el tramo (entre 0,7% y 1,3% del alquiler), para ahorrar horas de administración y reclamos.
-8. [product] [value] Los propietarios con 2 a 5 unidades en Argentina que administran solos no usan herramientas gratuitas como Rents por un motivo que podemos resolver (no les sirve, no la sostienen, el inquilino no la usa), y no solo porque no las conocen. Si es solo desconocimiento, el problema es de distribución y no de producto.
+8. [product] [value] Los propietarios con 2 a 5 unidades en Argentina que administran solos no usan herramientas gratuitas (por ejemplo, Rents) por un motivo que podemos resolver (no les sirve, no la sostienen, el inquilino no la usa), y no solo porque no las conocen. Si es solo desconocimiento, el problema es de distribución y no de producto.

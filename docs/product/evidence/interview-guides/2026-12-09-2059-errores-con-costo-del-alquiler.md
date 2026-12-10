@@ -12,7 +12,7 @@ survey: docs/product/evidence/surveys/2026-12-09-2049-errores-con-costo-del-alqu
   - **E3. Línea de tiempo del error.** Cómo fue el último error con costo, en qué momento del contrato pasó y qué costó en plata y en tiempo (creencia 2). Decide: si el valor está en momentos que se repiten (cada aumento, cada mes) o en momentos puntuales (firma, fin de contrato).
   - **E4. Qué sub-problema pesa más.** Cuál de los cuatro sub-problemas (aumentos tarde o mal calculados, pagos sin confirmar, servicios o expensas impagos al final, discusiones por el monto) le cuesta más al dueño en un año (creencia 5). Decide: qué sub-problema priorizar en `/explore-solutions`.
   - **E2. Problema o costo normal.** Si el dueño vive estos errores como algo a resolver o como parte de alquilar (creencia 1, segunda mitad; la primera mitad la mide la encuesta). Decide: seguir con la oportunidad, reencuadrarla o descartarla.
-  - Fuera de esta guía, por decisión del equipo: por qué no usan herramientas gratuitas como Rents (creencia 8). La fila de la agenda del brief sigue abierta.
+  - Fuera de esta guía, a propósito: por qué no usan herramientas gratuitas (creencia 8). Baja de prioridad hasta que se sostenga la creencia 1; acá solo se escucha si aparece sola en E2.2. No se nombra ninguna marca.
 - **Participantes:** propietarios en Argentina con 2 a 5 unidades en alquiler tradicional, que administran sin inmobiliaria y deciden ellos mismos los aumentos y los arreglos (segmento del brief; persona primaria: Adriana Molina). Salen de los opt-ins de la encuesta (ver Reclutamiento).
 - **Modo:** exploración. No se muestra ninguna idea ni producto.
 - **Duración:** 45 min (5 de apertura, 35 de cuerpo, 5 de cierre).
@@ -20,7 +20,7 @@ survey: docs/product/evidence/surveys/2026-12-09-2049-errores-con-costo-del-alqu
 
 ## Antes de la entrevista
 
-- Releer las respuestas del participante en la encuesta: Q3 y Q4 (fórmulas de ajuste), Q5 (qué situaciones marcó y cuántas veces), Q7 (el último caso que contó) y Q2 (cómo le pagan). Sirven para anclar "la última vez" en algo que ya contó, no para confirmarlo.
+- Releer las respuestas del participante en la encuesta: Q3 y Q4 (fórmulas de ajuste), Q5 (qué situaciones marcó y cuántas veces), Q6 (si buscó o probó alguna herramienta), Q7 (el último caso que contó) y Q2 (cómo le pagan). Sirven para anclar "la última vez" en algo que ya contó, no para confirmarlo.
 - Pedir permiso para grabar al empezar. Repetir que no se vende nada y que no hay respuestas correctas.
 - Regla del entrevistador: no nombrar ninguna app ni idea de producto, y no decir "error" antes de que lo diga el participante (culpa al dueño). Hablar de "lo que pasó", "esa situación".
 
