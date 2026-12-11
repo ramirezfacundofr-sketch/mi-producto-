@@ -9,11 +9,12 @@ beliefs: 1, 6, 8 (numeración de docs/product/overview.md al 2026-12-09)
 
 - **Objetivos de aprendizaje:**
   - **G1. Frecuencia de errores con costo.** Cuántos dueños del segmento tuvieron en los últimos 12 meses cada uno de los cinco casos de *error con costo* del overview (creencia 1, primera mitad; la segunda mitad, si lo viven como problema, queda para las entrevistas). Decide: seguir con la oportunidad, reencuadrarla o descartarla.
+    - **Regla de decisión** (fijada antes de publicar, sobre las respuestas calificadas sin las marcadas **borde**): si la mitad o más marca "Sí" en al menos una de las filas a a d de Q5, sigo con la oportunidad y las entrevistas explican el porqué. Si lo marca menos de 1 de cada 3, reencuadro antes de entrevistar (otro sub-problema u otro segmento). Entre esos dos valores, sigo pero lo resuelven las entrevistas. La fila e (2 horas en un mes) no cuenta sola: casi cualquier dueño la marca.
   - **G2. Fórmulas de ajuste en la cartera.** Cuántos dueños siguen dos o más índices o frecuencias de ajuste distintas en sus contratos vigentes (creencia 6). Decide: si se sostiene el "por qué ahora" o la oportunidad pierde urgencia.
-  - **G4. Herramientas gratuitas.** Qué usan hoy para llevar el control y en qué relación están con apps gratuitas como Rents: no las conocen, las conocen y no las probaron, las probaron y las dejaron, las usan (creencia 8). Decide: si el problema es de producto o de distribución, y arma los tres grupos del screener de entrevistas.
+  - **G4. Alternativa actual.** Con qué llevan hoy el control y si alguna vez buscaron o probaron una herramienta para esto, sin nombrar marcas (señal para la creencia 8, que baja de prioridad hasta que se sostenga la 1). Decide: si la competencia real es el workaround (planilla, WhatsApp, memoria) o una herramienta. Si la 1 se sostiene, Q6 arma los grupos de una ronda posterior sobre herramientas.
   - (G3, qué sub-problema pesa más y cuándo pasa, quedó fuera de esta encuesta por decisión del equipo.)
 - **Respondentes:** propietarios en Argentina con 2 a 5 unidades en alquiler tradicional que administran sin inmobiliaria (segmento del brief; persona primaria: Adriana Molina). Los que administran las unidades de un familiar (caso Florencia Ledesma) siguen, marcados como **borde**, y se analizan aparte. Los que tienen algunas unidades con inmobiliaria siguen, marcados como **mixto**.
-- **Uso principal:** con menos de 30 dueños alcanzables, los resultados son **direccionales**. El valor principal es reclutar la ronda de entrevistas sobre herramientas gratuitas (agenda del brief, primera fila).
+- **Uso principal:** con menos de 30 dueños alcanzables, los resultados son **direccionales**. El valor principal es G1 (si el problema existe) y reclutar la ronda de entrevistas sobre el último error con costo ([guía](../interview-guides/2026-12-09-2059-errores-con-costo-del-alquiler.md)).
 - **Duración estimada:** 3 de screening + 9 preguntas + 3 de opt-in, ~5 min.
 
 ## Screening
@@ -50,7 +51,7 @@ Q1. ¿Con qué llevás hoy el control de tus alquileres (pagos, aumentos, vencim
    - Una app o sistema para alquileres (¿cuál?): ____
    - Nada en particular, lo llevo en la cabeza
    - Otro: ____
-   > Goal: G4 (alternativa actual; el que ya usa una app no es candidato al grupo "no la conoce").
+   > Goal: G4 (alternativa actual: separa a quien usa planilla, WhatsApp, papel o nada de quien usa una app). Uso en la decisión: se cruza con Q5 para ver si algún workaround se asocia con más o menos errores con costo; si no se usa en ese cruce, sobra.
 
 Q2. ¿Cómo te pagan el alquiler tus inquilinos? Marcá todas las formas que se usen hoy. [opción múltiple]
    - Transferencia a mi cuenta
@@ -88,13 +89,13 @@ Q5. En los últimos 12 meses, ¿te pasó alguna de estas situaciones en alguno d
    - e. Un mes en el que le dedicaste 2 horas o más a resolver un tema del alquiler
    > Goal: G1 (los cinco casos de *error con costo* del overview, con sus umbrales; el texto evita la palabra "error" para no culpar al dueño y que no sub-reporte).
 
-Q6. ¿Cuál de estas frases describe mejor tu experiencia con apps para administrar alquileres, como Rents? [opción única]
-   - No conozco ninguna
-   - Conozco alguna, pero nunca la probé
+Q6. ¿Alguna vez buscaste o probaste alguna app o herramienta para administrar tus alquileres? [opción única]
+   - No, nunca busqué
+   - Busqué, pero no probé ninguna
    - Probé alguna y la dejé de usar
    - Uso una hoy
    - Otro: ____
-   > Goal: G4 (cuánto es desconocimiento y cuánto es abandono; define los tres grupos del screener: no la conoce / la conoce y no la probó / la probó y la dejó).
+   > Goal: G4 (señal de la creencia 8 sin nombrar marcas, para no condicionar al que no conoce ninguna; si la 1 se sostiene, separa los grupos de una ronda posterior).
 
 Q7. (Solo si marcó "Sí" en alguna fila de Q5.) Contanos la última de esas situaciones: qué pasó y qué te costó, en plata o en tiempo. [abierta, opcional]
    > Goal: G1 (tamaño del costo; además marca a los candidatos más ricos para la entrevista sobre el último error).
@@ -112,7 +113,7 @@ R1. ¿Trabajás en una inmobiliaria, en administración de propiedades o en una 
    → no es candidato si **sí**. Tampoco son candidatos los marcados **borde** en S1 ni los que respondieron "Uso una hoy" en Q6 sin haber marcado "Sí" en Q5 (no hay problema que explorar).
    > Goal: reclutamiento. Perfil de entrevista: dueño del segmento que decide él mismo, repartido en los tres grupos de Q6.
 
-R2. ¿Aceptarías una charla de 30 minutos, por videollamada o teléfono, sobre cómo administrás tus alquileres? No vendemos nada. [sí / no]
+R2. ¿Aceptarías una charla de unos 45 minutos, por videollamada o teléfono, sobre cómo administrás tus alquileres? No vendemos nada. [sí / no]
    > Goal: reclutamiento.
 
 R3. (Solo si dijo que sí.) ¿Cómo te contactamos? Nombre y WhatsApp o mail. Lo usamos solo para coordinar la charla. [abierta, opcional]
@@ -122,11 +123,16 @@ R3. (Solo si dijo que sí.) ¿Cómo te contactamos? Nombre y WhatsApp o mail. Lo
 
 | Canal | A quién llega y su sesgo | Alcance aprox. | Link |
 |---|---|---|---|
-| Red personal (mensaje directo por WhatsApp) | Dueños del segmento que conocés. Sobre-representa gente parecida a vos (edad, ciudad, manejo digital) y gente que responde para ayudarte: tiende a sub-reportar problemas y a conocer menos herramientas. | menos de 10 | link `canal=red` |
-| Referidos de la red personal (cada contacto reenvía a otro dueño) | Dueños a un paso de tu red: algo más diversos, mismo sesgo regional. | unknown | link `canal=referido` (se manda junto con el de la red, aparte, "para reenviar") |
-| Grupos de Facebook de dueños que alquilan directo: **{nombre del grupo 1}**, **{nombre del grupo 2}** (uno de AMBA y uno del interior; pedir permiso al admin antes de publicar) | Dueños que no te conocen, de otras ciudades y edades. Sobre-representa a quien tiene un conflicto activo y a los más digitales; mezcla inquilinos e inmobiliarias, que el screening corta. | unknown | un link por grupo: `canal=fb-{grupo}` |
+| Red personal (mensaje directo por WhatsApp) | Dueños del segmento que conocés. Sobre-representa gente parecida a vos (edad, ciudad, manejo digital) y gente que responde para ayudarte: tiende a sub-reportar problemas y a conocer menos herramientas. | menos de 10 | [link red](https://docs.google.com/forms/d/e/1FAIpQLSdLCplHUopO7zDOQXcZmnQPNPLHnVW8hX21RbVd0sDJ0DXcFw/viewform?usp=pp_url&entry.391588250=red) |
+| Referidos de la red personal (cada contacto reenvía a otro dueño) | Dueños a un paso de tu red: algo más diversos, mismo sesgo regional. | unknown | [link referido](https://docs.google.com/forms/d/e/1FAIpQLSdLCplHUopO7zDOQXcZmnQPNPLHnVW8hX21RbVd0sDJ0DXcFw/viewform?usp=pp_url&entry.391588250=referido) (se manda junto con el de la red, aparte, "para reenviar") |
+| Grupo de Facebook **ALQUILER DUEÑO DIRECTO** (pedir permiso al admin antes de publicar) | Dueños que no te conocen, de otras ciudades y edades. Sobre-representa a quien tiene un conflicto activo y a los más digitales; mezcla inquilinos e inmobiliarias, que el screening corta. Falta un segundo grupo del interior si el primero no alcanza. | unknown | [link fb](https://docs.google.com/forms/d/e/1FAIpQLSdLCplHUopO7zDOQXcZmnQPNPLHnVW8hX21RbVd0sDJ0DXcFw/viewform?usp=pp_url&entry.391588250=fb-alquiler-dueno-directo) |
 
-- **n objetivo:** 20 respuestas que pasen el screening (direccional; menos de 30, así que nada se lee como porcentaje del segmento) y **8 opt-ins** de candidatos válidos, con al menos 2 en cada grupo de Q6 (no la conoce / la conoce y no la probó / la probó y la dejó).
+- **Formulario:** Google Forms, creado con el script `encuesta-google-forms.gs` de los archivos del proyecto. En el formulario, Q7 va justo después de Q5 para que la abierta quede pegada a la matriz; la numeración de este archivo no cambia. Links por canal generados el 2026-12-09 (en la tabla). Antes de analizar, anotar acá la fecha en que se publicó cada uno.
+- **n objetivo:** 20 respuestas que pasen el screening (direccional; menos de 30, así que nada se lee como porcentaje del segmento) y **8 opt-ins** de candidatos válidos, con variedad en Q5 (ver el orden de prioridad en la guía de entrevista).
 - **Primera revisión:** lunes 2026-12-21.
+- **Plan de análisis (del feedback del curso, 2026-12-09):**
+  - G2: segmentar Q3 y Q4 por tipo de índice y por frecuencia, y cruzarlos con Q5 para ver si algún esquema se asocia con más errores con costo. Ayuda a priorizar sub-problemas.
+  - G2 y 2027: la encuesta solo da la foto de hoy. Si el "por qué ahora" se sostiene después de 2026 se ancla en fuentes regulatorias y contractuales y en series históricas (research de mercado), no en la encuesta.
+  - Mantener la traza objetivo ↔ preguntas (G1: Q5 y Q7; G2: Q3 y Q4; G4: Q1 y Q6) para decidir si los resultados salen mixtos.
 - **Cierre:** abierta hasta llegar a 20 calificadas y 8 opt-ins.
-- **¿Alcanza?** No está garantizado. La red personal da como mucho unas 5 a 8 respuestas calificadas; el resto depende de los referidos y de Facebook, los dos `unknown`. Si el 21/12 hay menos de 10 calificadas, sumar un tercer canal: mensaje a dueños que publican "dueño directo" en Zonaprop, Argenprop o Mercado Libre (sesgo: solo los que hoy buscan inquilino, cerca del inicio o fin de un contrato).
+- **¿Alcanza?** No está garantizado. La red personal da como mucho unas 5 a 8 respuestas calificadas; el resto depende de los referidos y de Facebook, los dos `unknown`. Canal offline sugerido por el feedback, para dueños que llevan todo en papel: administradores de consorcio o contadores de barrio que les reenvíen la encuesta o les pasen el contacto (link propio, `canal=offline`, a generar con el formulario). Si el 21/12 hay menos de 10 calificadas, sumar además un canal más: mensaje a dueños que publican "dueño directo" en Zonaprop, Argenprop o Mercado Libre (sesgo: solo los que hoy buscan inquilino, cerca del inicio o fin de un contrato).

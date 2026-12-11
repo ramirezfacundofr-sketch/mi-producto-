@@ -12,7 +12,7 @@ survey: docs/product/evidence/surveys/2026-12-09-2049-errores-con-costo-del-alqu
   - **E3. Línea de tiempo del error.** Cómo fue el último error con costo, en qué momento del contrato pasó y qué costó en plata y en tiempo (creencia 2). Decide: si el valor está en momentos que se repiten (cada aumento, cada mes) o en momentos puntuales (firma, fin de contrato).
   - **E4. Qué sub-problema pesa más.** Cuál de los cuatro sub-problemas (aumentos tarde o mal calculados, pagos sin confirmar, servicios o expensas impagos al final, discusiones por el monto) le cuesta más al dueño en un año (creencia 5). Decide: qué sub-problema priorizar en `/explore-solutions`.
   - **E2. Problema o costo normal.** Si el dueño vive estos errores como algo a resolver o como parte de alquilar (creencia 1, segunda mitad; la primera mitad la mide la encuesta). Decide: seguir con la oportunidad, reencuadrarla o descartarla.
-  - Fuera de esta guía, por decisión del equipo: por qué no usan herramientas gratuitas como Rents (creencia 8). La fila de la agenda del brief sigue abierta.
+  - Fuera de esta guía, a propósito: por qué no usan herramientas gratuitas (creencia 8). Baja de prioridad hasta que se sostenga la creencia 1; acá solo se escucha si aparece sola en E2.2. No se nombra ninguna marca.
 - **Participantes:** propietarios en Argentina con 2 a 5 unidades en alquiler tradicional, que administran sin inmobiliaria y deciden ellos mismos los aumentos y los arreglos (segmento del brief; persona primaria: Adriana Molina). Salen de los opt-ins de la encuesta (ver Reclutamiento).
 - **Modo:** exploración. No se muestra ninguna idea ni producto.
 - **Duración:** 45 min (5 de apertura, 35 de cuerpo, 5 de cierre).
@@ -20,7 +20,7 @@ survey: docs/product/evidence/surveys/2026-12-09-2049-errores-con-costo-del-alqu
 
 ## Antes de la entrevista
 
-- Releer las respuestas del participante en la encuesta: Q3 y Q4 (fórmulas de ajuste), Q5 (qué situaciones marcó y cuántas veces), Q7 (el último caso que contó) y Q2 (cómo le pagan). Sirven para anclar "la última vez" en algo que ya contó, no para confirmarlo.
+- Releer las respuestas del participante en la encuesta: Q3 y Q4 (fórmulas de ajuste), Q5 (qué situaciones marcó y cuántas veces), Q6 (si buscó o probó alguna herramienta), Q7 (el último caso que contó) y Q2 (cómo le pagan). Sirven para anclar "la última vez" en algo que ya contó, no para confirmarlo.
 - Pedir permiso para grabar al empezar. Repetir que no se vende nada y que no hay respuestas correctas.
 - Regla del entrevistador: no nombrar ninguna app ni idea de producto, y no decir "error" antes de que lo diga el participante (culpa al dueño). Hablar de "lo que pasó", "esa situación".
 
@@ -32,6 +32,7 @@ A1. Contame un poco de tus alquileres: cuántas unidades tenés, desde cuándo a
 
 A2. ¿Cómo es un mes típico con los alquileres? ¿Qué cosas tenés que hacer y cuándo?
    - Sondeos: ¿dónde lo anotás? ¿Cuánto tiempo te lleva en un mes normal?
+   - Si responde en abstracto ("y, lo normal"), anclar: "Contame el mes pasado: ¿qué hiciste con los alquileres y cuándo?"
    > Objetivo: contexto para E3 y E4; línea de base de un mes "sin problemas".
 
 ## Cuerpo
@@ -104,10 +105,11 @@ Agradecer. No hay incentivo: ofrecer mandarle un resumen de lo que aprendimos, s
 Candidatos válidos: pasan el screening de la encuesta, no están marcados **borde** en S1 y respondieron **no** en R1. Como mucho uno marcado **mixto** en S3 (sirve de contraste con la inmobiliaria para E2).
 
 Orden de prioridad (primero los que contradicen una creencia, porque enseñan más):
-1. Marcaron "Sí" en Q5-d (servicios o expensas al final del contrato) y "No" en Q5-a y Q5-c: contradicen la creencia 2.
-2. Marcaron "No" en Q5-a (aumentos) y "Sí" en Q5-b o Q5-c: contradicen la creencia 5.
-3. Marcaron "No" en todas las filas de Q5: contradicen la creencia 1. Uno o dos como mucho; sirven para E2 (qué hacen distinto) más que para E3.
-4. Marcaron "Sí, dos veces o más" en Q5-a o Q5-c y contaron un caso en Q7: confirman. Completan la muestra.
+1. Marcaron algún "Sí" en Q5 (filas a a d) y "No, nunca busqué" en Q6: tuvieron el error y no hicieron nada para evitarlo. Son los que más pueden contradecir la creencia principal (1, segunda mitad: lo vive como problema).
+2. Marcaron "Sí" en Q5-d (servicios o expensas al final del contrato) y "No" en Q5-a y Q5-c: contradicen la creencia 2.
+3. Marcaron "No" en Q5-a (aumentos) y "Sí" en Q5-b o Q5-c: contradicen la creencia 5.
+4. Marcaron "No" en todas las filas de Q5: contradicen la creencia 1. Uno o dos como mucho; sirven para E2 (qué hacen distinto) más que para E3.
+5. Marcaron "Sí, dos veces o más" en Q5-a o Q5-c y contaron un caso en Q7: confirman. Completan la muestra.
 
 Dentro de cada grupo, buscar variedad: edad (Q9), AMBA e interior (Q8) y una o varias fórmulas de ajuste (Q3, Q4).
 
