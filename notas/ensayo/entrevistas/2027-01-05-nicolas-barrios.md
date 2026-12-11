@@ -1,5 +1,5 @@
 ---
-source: real
+source: synthetic
 participant: Nicolás Barrios
 role: Propietario que administra sin inmobiliaria, cartera propia y familiar (alquiler residencial tradicional, 4 unidades, Argentina)
 country: Argentina

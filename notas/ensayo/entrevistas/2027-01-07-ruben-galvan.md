@@ -1,5 +1,5 @@
 ---
-source: real
+source: synthetic
 participant: Rubén Galván
 role: Propietario que administra sin inmobiliaria, cartera propia (alquiler residencial tradicional, 3 unidades, Argentina)
 country: Argentina

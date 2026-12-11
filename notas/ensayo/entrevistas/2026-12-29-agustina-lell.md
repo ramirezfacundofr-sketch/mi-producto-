@@ -1,5 +1,5 @@
 ---
-source: real
+source: synthetic
 participant: Agustina Lell
 role: Propietaria que administra sin inmobiliaria, cartera heredada y propia (alquiler residencial tradicional, 3 departamentos, Argentina)
 country: Argentina

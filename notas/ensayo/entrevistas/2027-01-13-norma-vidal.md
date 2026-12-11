@@ -1,5 +1,5 @@
 ---
-source: real
+source: synthetic
 participant: Norma Vidal
 role: Propietaria que administra sin inmobiliaria, cartera familiar (alquiler residencial tradicional, 2 departamentos, Argentina)
 country: Argentina

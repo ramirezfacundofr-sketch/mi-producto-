@@ -1,5 +1,5 @@
 ---
-source: real
+source: synthetic
 participant: Ernesto Giménez
 role: Propietario que administra sin inmobiliaria, cartera propia (alquiler residencial tradicional, 3 casas, Argentina)
 country: Argentina

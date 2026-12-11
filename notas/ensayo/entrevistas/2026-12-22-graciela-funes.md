@@ -1,5 +1,5 @@
 ---
-source: real
+source: synthetic
 participant: Graciela Funes
 role: Propietaria que administra sin inmobiliaria, cartera familiar (alquiler residencial tradicional, 3 departamentos, Argentina)
 country: Argentina

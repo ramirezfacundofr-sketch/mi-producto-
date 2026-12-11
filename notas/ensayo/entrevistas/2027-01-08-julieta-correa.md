@@ -1,5 +1,5 @@
 ---
-source: real
+source: synthetic
 participant: Julieta Correa
 role: Propietaria que administra sin inmobiliaria, cartera heredada (alquiler residencial tradicional, 2 departamentos, Argentina)
 country: Argentina

@@ -1,5 +1,5 @@
 ---
-source: real
+source: synthetic
 participant: Hugo Pereyra
 role: Propietario que administra sin inmobiliaria, cartera propia (alquiler residencial tradicional, 3 departamentos, Argentina)
 country: Argentina

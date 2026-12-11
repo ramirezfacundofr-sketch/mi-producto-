@@ -1,5 +1,5 @@
 ---
-source: real
+source: synthetic
 participant: Martín Arce
 role: Propietario que administra sin inmobiliaria, cartera propia (alquiler residencial tradicional, 4 unidades, Argentina)
 country: Argentina

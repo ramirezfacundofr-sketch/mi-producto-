@@ -1,5 +1,5 @@
 ---
-source: real
+source: synthetic
 participant: Pablo Ocampo
 role: Propietario que administra en parte con inmobiliaria, cartera propia (alquiler residencial tradicional, 4 departamentos, Argentina)
 country: Argentina
