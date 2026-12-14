@@ -88,5 +88,7 @@ Las creencias de viabilidad se validan con **señales de negocio** (acción de p
 
 ## Ideas candidatas (sin evaluar)
 
-- Espacio compartido entre propietario e inquilino con contrato, pagos, ajustes, vencimientos, servicios y arreglos (del overview).
-- Aumento calculado con el índice oficial y avisado automáticamente (de una creencia del overview).
+Evaluadas el 2026-12-12 en [solutions.md](solutions.md): se eligió para testear `asistente-whatsapp` (A3), una alternativa nueva.
+
+- Espacio compartido entre propietario e inquilino con contrato, pagos, ajustes, vencimientos, servicios y arreglos (del overview). → `parked` en [solutions.md](solutions.md) (A1)
+- Aumento calculado con el índice oficial y avisado automáticamente (de una creencia del overview). → `parked` en [solutions.md](solutions.md) (A2)
