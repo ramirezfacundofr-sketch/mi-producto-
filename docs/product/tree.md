@@ -1,5 +1,5 @@
 # Alquileres en orden — árbol de producto
-generated: 2026-12-07 21:40 · rebuilt from the files, never edited by hand
+generated: 2026-12-14 18:51 · rebuilt from the files, never edited by hand
 
 **Resultado:** unidades pagas activas a los 3 meses
 
@@ -7,8 +7,8 @@ generated: 2026-12-07 21:40 · rebuilt from the files, never edited by hand
 
 - **Oportunidad: errores con costo por perder el control del alquiler** · `framed` · [brief](opportunities/errores-con-costo-del-alquiler/brief.md)
   - Creencias: 0 confirmadas · 0 contradichas o debilitadas · 2 sin verificar
-  - Soluciones: not explored
-  - Tests: none
+  - Soluciones: 5 comparadas · `chosen`: asistente-whatsapp (para testear) · 2 parked · 2 discarded · [solutions](opportunities/errores-con-costo-del-alquiler/solutions.md)
+  - Tests: none (siguiente: /design-solution-tests)
 
 ## Lo que muestra el árbol
 
