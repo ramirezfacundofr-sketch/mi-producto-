@@ -51,7 +51,7 @@ El usuario eligió A3 (`asistente-whatsapp`) para testear el 2026-12-12, en lín
 La recomendación cambiaría si los dueños reales no le dan sus contratos a un tercero, si el trabajo manual por unidad no deja margen, o si aparece evidencia real de que los inquilinos usan un portal (eso traería de vuelta a A1).
 
 ## A testear
-- A3: "Los dueños le confían sus contratos a un tercero por WhatsApp y pagan por unidad para que les calcule y avise cada aumento y les lleve el estado de los pagos". Es la creencia que la mata: si no entregan los contratos o no pagan, no hay servicio ni unidades pagas, y lo demás no importa. Se diseña en /design-solution-tests.
+- A3: "Los dueños le confían sus contratos a un tercero por WhatsApp y pagan por unidad para que les calcule y avise cada aumento y les lleve el estado de los pagos". Es la creencia que la mata: si no entregan los contratos o no pagan, no hay servicio ni unidades pagas, y lo demás no importa. Diseñado como T1 en [solution-tests.md](solution-tests.md) (2026-12-14).
 
 ## Propuesta de valor: asistente-whatsapp
 Escrita para Adriana Molina (primary).
