@@ -1,0 +1,121 @@
+id,fuente,fecha,user_id,tema,temas_secundarios,parte,tipo
+F001,mensaje al servicio,2027-01-19,D02,identidad,,oferta y pago,complaint
+F002,mensaje al servicio,2027-01-20,D05,momento,,oferta y cobro mensual,complaint
+F003,mensaje al servicio,2027-01-21,D07,identidad,,oferta y pago,complaint
+F004,mensaje al servicio,2027-01-22,D01,alta,,alta,praise
+F005,comentario grupo Facebook,2027-01-24,,identidad,,oferta y pago,complaint
+F006,motivo de corte o baja,2027-01-25,D02,identidad,,oferta y pago,complaint
+F007,mensaje al servicio,2027-01-25,D03,precio,,precio,praise
+F008,motivo de corte o baja,2027-01-26,D05,momento,,oferta y cobro mensual,complaint
+F009,mensaje al servicio,2027-01-27,D10,datos,,alta,complaint
+F010,mensaje al servicio,2027-01-27,D06,alta,,alta,praise
+F011,nota del operador,2027-01-28,D07,identidad,,oferta y pago,complaint
+F012,mensaje al servicio,2027-01-29,D06,fuera,,-,-
+F013,motivo de corte o baja,2027-01-30,D10,datos,,alta,complaint
+F014,mensaje al servicio,2027-01-31,D12,momento,,oferta y cobro mensual,complaint
+F015,mensaje al servicio,2027-01-31,D11,error,,alta y aviso,bug
+F016,nota del operador,2027-02-01,D08,momento,precio,oferta y cobro mensual,complaint
+F017,mensaje al servicio,2027-02-02,D03,valor,,aviso y pagos,praise
+F018,comentario grupo Facebook,2027-02-03,,identidad,datos,oferta y pago,complaint
+F019,mensaje al servicio,2027-02-04,D01,fuera,,-,-
+F020,motivo de corte o baja,2027-02-05,D12,momento,,oferta y cobro mensual,complaint
+F021,mensaje al servicio,2027-02-05,D06,demora,,atencion,complaint
+F022,comentario grupo Facebook,2027-02-08,,fuera,,-,-
+F023,mensaje al servicio,2027-02-09,D03,inquilino,,aviso y pagos,request
+F024,mensaje al servicio,2027-02-11,D13,identidad,,oferta y pago,complaint
+F025,comentario grupo Facebook,2027-02-12,,momento,,oferta y cobro mensual,complaint
+F026,mensaje al servicio,2027-02-13,D14,alta,,alta,praise
+F027,mensaje al servicio,2027-02-14,D15,identidad,,oferta y pago,complaint
+F028,motivo de corte o baja,2027-02-15,D15,ajena,,baja,sin-tipo
+F029,mensaje al servicio,2027-02-16,D16,datos,,alta,complaint
+F030,mensaje al servicio,2027-02-16,D11,demora,,atencion,complaint
+F031,mensaje al servicio,2027-02-18,D34,fuera,,-,-
+F032,comentario grupo Facebook,2027-02-19,,identidad,,oferta y pago,complaint
+F033,mensaje al servicio,2027-02-20,D01,valor,,aviso y pagos,praise
+F034,mensaje al servicio,2027-02-21,D18,precio,,precio,praise
+F035,motivo de corte o baja,2027-02-22,D16,datos,,alta,complaint
+F036,respuesta de cierre,2027-02-22,D01,valor,registro,aviso y pagos,praise
+F037,mensaje al servicio,2027-02-23,D21,momento,,oferta y cobro mensual,complaint
+F038,respuesta de cierre,2027-02-23,D03,valor,,aviso y pagos,praise
+F039,mensaje al servicio,2027-02-24,D22,identidad,,oferta y pago,complaint
+F040,respuesta de cierre,2027-02-25,D06,demora,,atencion,complaint
+F041,mensaje al servicio,2027-02-25,D14,fuera,,-,-
+F042,mensaje al servicio,2027-02-26,D24,identidad,,oferta y pago,complaint
+F043,comentario grupo Facebook,2027-02-27,,valor,,aviso y pagos,praise
+F044,mensaje al servicio,2027-02-28,D25,momento,,oferta y cobro mensual,complaint
+F045,respuesta de cierre,2027-03-02,D21,momento,,oferta y cobro mensual,complaint
+F046,mensaje al servicio,2027-03-02,D01,valor,,aviso y pagos,praise
+F047,comentario grupo Facebook,2027-03-02,,fuera,,-,-
+F048,mensaje al servicio,2027-03-03,D06,demora,,atencion,complaint
+F049,mensaje al servicio,2027-03-03,D19,inquilino,,aviso y pagos,usability
+F050,nota del operador,2027-03-03,D11,error,,alta y aviso,bug
+F051,mensaje al servicio,2027-03-04,D28,identidad,,oferta y pago,complaint
+F052,nota del operador,2027-03-04,D24,identidad,,oferta y pago,complaint
+F053,comentario grupo Facebook,2027-03-05,D24,datos,identidad,alta,complaint
+F054,motivo de corte o baja,2027-03-05,D25,momento,,oferta y cobro mensual,complaint
+F055,mensaje al servicio,2027-03-05,D14,demora,,atencion,complaint
+F056,mensaje al servicio,2027-03-05,D29,debil,,varias,request
+F057,mensaje al servicio,2027-03-06,D26,alta,registro,alta,praise
+F058,mensaje al servicio,2027-03-07,D30,identidad,,oferta y pago,complaint
+F059,mensaje al servicio,2027-03-08,D19,demora,,atencion,complaint
+F060,motivo de corte o baja,2027-03-08,D11,error,,alta y aviso,bug
+F061,mensaje al servicio,2027-03-09,D32,momento,,oferta y cobro mensual,complaint
+F062,nota del operador,2027-03-09,D06,demora,,atencion,complaint
+F063,motivo de corte o baja,2027-03-10,D28,identidad,,oferta y pago,complaint
+F064,mensaje al servicio,2027-03-10,D18,momento,,oferta y cobro mensual,complaint
+F065,comentario grupo Facebook,2027-03-10,,inquilino,,aviso y pagos,request
+F066,mensaje al servicio,2027-03-11,D26,demora,,atencion,complaint
+F067,mensaje al servicio,2027-03-12,D06,inquilino,,aviso y pagos,request
+F068,mensaje al servicio,2027-03-12,D33,precio,,precio,praise
+F069,mensaje al servicio,2027-03-12,D34,fuera,,-,-
+F070,mensaje al servicio,2027-03-13,D36,datos,,alta,complaint
+F071,respuesta de cierre,2027-03-13,D30,identidad,,oferta y pago,complaint
+F072,mensaje al servicio,2027-03-14,D33,debil,,varias,bug
+F073,comentario grupo Facebook,2027-03-15,,identidad,,oferta y pago,complaint
+F074,nota del operador,2027-03-15,D32,momento,,oferta y cobro mensual,complaint
+F075,respuesta de cierre,2027-03-15,D14,momento,,oferta y cobro mensual,complaint
+F076,mensaje al servicio,2027-03-16,D37,fuera,,-,-
+F077,mensaje al servicio,2027-03-17,D38,momento,,oferta y cobro mensual,complaint
+F078,mensaje al servicio,2027-03-17,D33,demora,,atencion,complaint
+F079,motivo de corte o baja,2027-03-19,D36,datos,,alta,complaint
+F080,comentario grupo Facebook,2027-03-19,,fuera,,-,-
+F081,motivo de corte o baja,2027-03-22,D18,momento,,oferta y cobro mensual,complaint
+F082,mensaje al servicio,2027-03-22,D06,demora,,atencion,complaint
+F083,respuesta de cierre,2027-03-22,D19,demora,,atencion,complaint
+F084,respuesta de cierre,2027-03-22,D01,precio,valor,precio,praise
+F085,comentario grupo Facebook,2027-03-24,,momento,,oferta y cobro mensual,complaint
+F086,respuesta de cierre,2027-03-24,D38,momento,,oferta y cobro mensual,complaint
+F087,nota del operador,2027-03-25,D19,inquilino,,aviso y pagos,request
+F088,respuesta de cierre,2027-03-25,D06,valor,,aviso y pagos,praise
+F089,mensaje al servicio,2027-03-27,,fuera,,-,-
+F090,comentario grupo Facebook,2027-03-28,,debil,,varias,request
+F091,mensaje al servicio,2027-03-29,D37,demora,,atencion,complaint
+F092,mensaje al servicio,2027-03-29,D26,aviso,,aviso del aumento,complaint
+F093,mensaje al servicio,2027-03-30,D01,aviso,,aviso del aumento,complaint
+F094,mensaje al servicio,2027-03-31,D14,aviso,,aviso del aumento,complaint
+F095,mensaje al servicio,2027-04-01,D33,aviso,,aviso del aumento,complaint
+F096,comentario grupo Facebook,2027-04-02,,identidad,,oferta y pago,complaint
+F097,mensaje al servicio,2027-04-02,D03,aviso,,aviso del aumento,complaint
+F098,mensaje al servicio,2027-04-03,D19,valor,,aviso y pagos,praise
+F099,nota del operador,2027-04-05,D33,demora,,atencion,complaint
+F100,respuesta de cierre,2027-04-05,D26,demora,,atencion,complaint
+F101,mensaje al servicio,2027-04-06,D19,demora,,atencion,complaint
+F102,nota del operador,2027-04-06,D14,aviso,,aviso del aumento,complaint
+F103,mensaje al servicio,2027-04-07,D33,fuera,,-,-
+F104,comentario grupo Facebook,2027-04-08,,demora,valor,atencion,complaint
+F105,mensaje al servicio,2027-04-08,D37,aviso,,aviso del aumento,complaint
+F106,mensaje al servicio,2027-04-09,D26,inquilino,,aviso y pagos,request
+F107,comentario grupo Facebook,2027-04-10,,fuera,,-,-
+F108,mensaje al servicio,2027-04-12,D26,demora,,atencion,complaint
+F109,mensaje al servicio,2027-04-12,D01,debil,,varias,request
+F110,respuesta de cierre,2027-04-12,D33,valor,registro,aviso y pagos,praise
+F111,nota del operador,2027-04-13,D37,inquilino,,aviso y pagos,request
+F112,mensaje al servicio,2027-04-14,D06,aviso,,aviso del aumento,complaint
+F113,respuesta de cierre,2027-04-15,D14,aviso,,aviso del aumento,complaint
+F114,comentario grupo Facebook,2027-04-15,,valor,precio,aviso y pagos,praise
+F115,mensaje al servicio,2027-04-16,D19,fuera,,-,-
+F116,motivo de corte o baja,2027-04-17,D03,ajena,,baja,sin-tipo
+F117,respuesta de cierre,2027-04-18,D37,valor,precio,aviso y pagos,praise
+F118,nota del operador,2027-04-19,D37,debil,,varias,request
+F119,nota del operador,2027-04-20,D26,valor,,aviso y pagos,praise
+F120,respuesta de cierre,2027-04-23,D03,aviso,,aviso del aumento,complaint
