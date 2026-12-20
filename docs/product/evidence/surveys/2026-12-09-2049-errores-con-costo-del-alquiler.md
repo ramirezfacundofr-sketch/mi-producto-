@@ -15,7 +15,7 @@ beliefs: 1, 6, 8 (numeración de docs/product/overview.md al 2026-12-09)
   - (G3, qué sub-problema pesa más y cuándo pasa, quedó fuera de esta encuesta por decisión del equipo.)
 - **Respondentes:** propietarios en Argentina con 2 a 5 unidades en alquiler tradicional que administran sin inmobiliaria (segmento del brief; persona primaria: Adriana Molina). Los que administran las unidades de un familiar (caso Florencia Ledesma) siguen, marcados como **borde**, y se analizan aparte. Los que tienen algunas unidades con inmobiliaria siguen, marcados como **mixto**.
 - **Uso principal:** con menos de 30 dueños alcanzables, los resultados son **direccionales**. El valor principal es G1 (si el problema existe) y reclutar la ronda de entrevistas sobre el último error con costo ([guía](../interview-guides/2026-12-09-2059-errores-con-costo-del-alquiler.md)).
-- **Duración estimada:** 3 de screening + 9 preguntas + 3 de opt-in, ~5 min.
+- **Duración estimada:** 3 de screening + 9 preguntas + 4 de opt-in, ~5 min.
 
 ## Screening
 
@@ -107,7 +107,7 @@ Q9. ¿Qué edad tenés? [opción única]
    - Menos de 35 · 35 a 49 · 50 a 64 · 65 o más · Prefiero no decirlo
    > Goal: corte por edad (el brief pide contrastar un dueño mayor con poco manejo digital); también muestra el sesgo de la red personal.
 
-## Screening + opt-in (reclutamiento para entrevistas)
+## Screening + opt-in (reclutamiento para entrevistas y para el test T1)
 
 R1. ¿Trabajás en una inmobiliaria, en administración de propiedades o en una empresa de software para alquileres? [sí / no]
    → no es candidato si **sí**. Tampoco son candidatos los marcados **borde** en S1 ni los que respondieron "Uso una hoy" en Q6 sin haber marcado "Sí" en Q5 (no hay problema que explorar).
@@ -116,8 +116,11 @@ R1. ¿Trabajás en una inmobiliaria, en administración de propiedades o en una 
 R2. ¿Aceptarías una charla de unos 45 minutos, por videollamada o teléfono, sobre cómo administrás tus alquileres? No vendemos nada. [sí / no]
    > Goal: reclutamiento.
 
-R3. (Solo si dijo que sí.) ¿Cómo te contactamos? Nombre y WhatsApp o mail. Lo usamos solo para coordinar la charla. [abierta, opcional]
-   > Goal: reclutamiento. Dato personal (Ley 25.326): no se comparte y se borra después de la ronda de entrevistas.
+R3. (Solo si dijo que sí en R2 o en R4.) ¿Cómo te contactamos? Nombre y WhatsApp o mail. Lo usamos solo para coordinar la charla y, si marcaste que sí en la pregunta sobre el servicio, para contarte de eso. [abierta, opcional]
+   > Goal: reclutamiento. Dato personal (Ley 25.326): no se comparte. Se borra después de la ronda de entrevistas; el de quien dijo que sí en R4, después del test de solución T1.
+
+R4. Aparte de la charla: ¿querés que te contemos si armamos un servicio que te lleve los aumentos y los pagos de tus alquileres? Puede ser pago. [sí / no]
+   > Goal: permiso para recibir una oferta, separado del de la charla (R2 promete "No vendemos nada"). Recluta el test T1 de [solution-tests.md](../../opportunities/errores-con-costo-del-alquiler/solution-tests.md). Se pregunta aunque haya dicho que no en R2. Solo quien dice que sí recibe la oferta, y siempre después de su entrevista, si la tiene. Mismas exclusiones que R1 para la oferta.
 
 ## Distribución
 
@@ -127,7 +130,7 @@ R3. (Solo si dijo que sí.) ¿Cómo te contactamos? Nombre y WhatsApp o mail. Lo
 | Referidos de la red personal (cada contacto reenvía a otro dueño) | Dueños a un paso de tu red: algo más diversos, mismo sesgo regional. | unknown | [link referido](https://docs.google.com/forms/d/e/1FAIpQLSdLCplHUopO7zDOQXcZmnQPNPLHnVW8hX21RbVd0sDJ0DXcFw/viewform?usp=pp_url&entry.391588250=referido) (se manda junto con el de la red, aparte, "para reenviar") |
 | Grupo de Facebook **ALQUILER DUEÑO DIRECTO** (pedir permiso al admin antes de publicar) | Dueños que no te conocen, de otras ciudades y edades. Sobre-representa a quien tiene un conflicto activo y a los más digitales; mezcla inquilinos e inmobiliarias, que el screening corta. Falta un segundo grupo del interior si el primero no alcanza. | unknown | [link fb](https://docs.google.com/forms/d/e/1FAIpQLSdLCplHUopO7zDOQXcZmnQPNPLHnVW8hX21RbVd0sDJ0DXcFw/viewform?usp=pp_url&entry.391588250=fb-alquiler-dueno-directo) |
 
-- **Formulario:** Google Forms, creado con el script `encuesta-google-forms.gs` de los archivos del proyecto. En el formulario, Q7 va justo después de Q5 para que la abierta quede pegada a la matriz; la numeración de este archivo no cambia. Links por canal generados el 2026-12-09 (en la tabla). Antes de analizar, anotar acá la fecha en que se publicó cada uno.
+- **Formulario:** Google Forms, creado con el script `encuesta-google-forms.gs` de los archivos del proyecto. En el formulario, Q7 va justo después de Q5 para que la abierta quede pegada a la matriz, y R4 va antes de R3 para pedir el contacto una sola vez; la numeración de este archivo no cambia. R4 se agregó el 2026-12-14: hay que sumarla a mano al formulario (y al script) antes de publicar. Links por canal generados el 2026-12-09 (en la tabla). Antes de analizar, anotar acá la fecha en que se publicó cada uno.
 - **n objetivo:** 20 respuestas que pasen el screening (direccional; menos de 30, así que nada se lee como porcentaje del segmento) y **8 opt-ins** de candidatos válidos, con variedad en Q5 (ver el orden de prioridad en la guía de entrevista).
 - **Primera revisión:** lunes 2026-12-21.
 - **Plan de análisis (del feedback del curso, 2026-12-09):**
