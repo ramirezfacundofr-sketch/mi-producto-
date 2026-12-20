@@ -8,21 +8,22 @@ status: ready
 # Tests de solución para: errores con costo por perder el control del alquiler
 
 ## Por qué testear
-Se testea A3 (`asistente-whatsapp`), la alternativa elegida el 2026-12-12. No hay evidencia `real` de nadie que haya reaccionado a un servicio así, ni siquiera a uno parecido. Lo que hay es `secondary` sobre el mercado y `synthetic` sobre el dolor (las entrevistas y la encuesta de ensayo de `notas/ensayo/` no se usan como evidencia). La pregunta que la evidencia no responde es si un dueño real le entrega a un tercero, por WhatsApp, los contratos con los datos del inquilino y paga por eso. Si no lo hace, A3 no tiene servicio ni unidades pagas.
+Se testea A3 (`asistente-whatsapp`), la alternativa elegida el 2026-12-12. No hay evidencia `real` de nadie que haya reaccionado a un servicio así, ni siquiera a uno parecido. Lo que hay es `secondary` sobre el mercado y `synthetic` sobre el dolor (las entrevistas y la encuesta de ensayo de `notas/ensayo/` no se usan como evidencia). La pregunta que la evidencia no responde es si un dueño real le entrega a un tercero, por WhatsApp, los datos de ajuste de sus alquileres (cláusula, fecha y monto actual) y paga por eso. Si no lo hace, A3 no tiene servicio ni unidades pagas.
 
-## T1. asistente-whatsapp: concierge pago con entrega de contratos
+## T1. asistente-whatsapp: concierge pago con entrega de datos de ajuste
 - **Test status:** ready
 - **Designed:** 2026-12-14
-- **Belief under test:** "Los propietarios con 2 a 5 unidades en Argentina que administran solos le mandan a un servicio por WhatsApp los contratos de sus unidades, con los datos del inquilino, para que les calcule y avise cada aumento." (creencia 9 de `docs/product/overview.md`). El pago del primer mes es el compromiso que hace que mandar los contratos cuente como señal. No se testea el precio por separado (creencias 4 y 11). Por eso se registra en qué paso se corta cada dueño: así un resultado intermedio dice qué cambiar.
+- **Revised:** 2026-12-20, antes de la ronda real: el pedido ya no incluye el contrato ni datos del inquilino. No invalida ningún resultado, porque todavía no hay ninguno con dueños reales.
+- **Belief under test:** "Los propietarios con 2 a 5 unidades en Argentina que administran solos le mandan a un servicio por WhatsApp los datos de ajuste de sus unidades (cláusula de ajuste, fecha y monto actual) para que les calcule y avise cada aumento." (creencia 9 de `docs/product/overview.md`). El pago del primer mes es el compromiso que hace que mandar los datos cuente como señal. No se testea el precio por separado (creencias 4 y 11). Por eso se registra en qué paso se corta cada dueño: así un resultado intermedio dice qué cambiar.
 - **Risk:** [value]
 - **Test type:** concierge
 - **What we do:**
-  1. Se le manda a cada dueño, uno por uno y por WhatsApp, la oferta del servicio tal como está en la propuesta de valor de A3. Unos días antes de cada aumento recibe el monto calculado con el índice de su contrato y un mensaje listo para reenviar al inquilino, con la cuenta verificable. Cada mes se le pregunta si entró el pago de cada unidad y se le lleva el estado. El alta la hacemos nosotros a partir de las fotos de los contratos.
+  1. Se le manda a cada dueño, uno por uno y por WhatsApp, la oferta del servicio tal como está en la propuesta de valor de A3. Unos días antes de cada aumento recibe el monto calculado con el índice de su contrato y un mensaje listo para reenviar al inquilino, con la cuenta verificable. Cada mes se le pregunta si entró el pago de cada unidad y se le lleva el estado. El alta la hacemos nosotros a partir de la cláusula de ajuste, la fecha y el monto actual.
   2. Antes de mostrar el precio se le pregunta si conoce alguna app o herramienta gratis para esto, sin nombrar marcas. Es la ancla "gratis" de la agenda del brief, y se registra para leer el resultado, no para decidir.
   3. Precio concreto: **2,5% del alquiler mensual, por unidad y por mes**, con el monto en pesos ya calculado para su alquiler (por ejemplo, $15.000 con un alquiler de $600.000). Se compara contra la inmobiliaria (4% a 6%), que es el ancla de un servicio delegado. Sin permanencia: se da de baja cuando quiera. No se ofrece devolución, porque cambiaría el compromiso que se mide.
-  4. El pedido, en el mismo mensaje: que en los próximos 7 días mande las fotos de los contratos de las unidades que quiera sumar y pague el primer mes de esas unidades (alias o link de pago).
+  4. El pedido, en el mismo mensaje: que en los próximos 7 días mande, de cada unidad que quiera sumar, la cláusula de ajuste (foto tapando nombres y DNI, o escrita), la fecha de inicio o del último ajuste y el monto actual, y pague el primer mes de esas unidades (alias o link de pago).
   5. Un solo recordatorio, al día 3 o 4, a quien no haya hecho nada. No se insiste más: más empujones inflan la señal.
-  6. A quien manda los contratos y paga se le da el servicio de verdad, a mano. El test no termina con una promesa incumplida.
+  6. A quien manda los datos y paga se le da el servicio de verdad, a mano. El test no termina con una promesa incumplida.
 - **With whom:** dueños **reales** del segmento: 2 a 5 unidades en Argentina, administran solos y deciden ellos (no los marcados **borde** ni los que trabajan en inmobiliarias o software para alquileres). Mínimo 10 dueños que reciban la oferta.
   - **Reclutamiento:** los que dejaron el opt-in en la encuesta real (`evidence/surveys/2026-12-09-2049-errores-con-costo-del-alquiler.md`) **y dieron un permiso aparte para recibir una oferta**. El opt-in de la encuesta dice "No vendemos nada" y que el contacto se usa solo para coordinar la charla y se borra después: no se le puede mandar una oferta paga a nadie sin ese segundo permiso (Ley 25.326 y la palabra dada). El permiso es la pregunta **R4** de la encuesta (agregada el 2026-12-14): solo reciben la oferta los que dijeron que sí en R4, aunque hayan dicho que no a la charla. Para quien haya respondido sin R4, el permiso se pide al cerrar la entrevista, como pedido aparte de mandarle un mensaje después. La oferta se manda **después** de la entrevista, nunca antes ni durante, para no contaminarla.
   - Si con el opt-in no se llega a 10, se completa con dueños contactados uno por uno en el grupo de Facebook ALQUILER DUEÑO DIRECTO (con permiso del admin) o en avisos "dueño directo" de Zonaprop, Argenprop o Mercado Libre, con las mismas preguntas de screening antes de la oferta.
@@ -31,14 +32,14 @@ Se testea A3 (`asistente-whatsapp`), la alternativa elegida el 2026-12-12. No ha
 - **Material needed:** lo mínimo para producir la señal:
   - El mensaje de oferta por WhatsApp, con qué hace y qué no hace el servicio, el precio en % y en pesos, y el pedido con plazo de 7 días.
   - El mensaje de recordatorio.
-  - Una nota corta de datos personales: qué se hace con los contratos, dónde se guardan, quién los ve y cómo pedir que se borren.
+  - Una nota corta de datos personales: qué se hace con lo que manda, dónde se guarda, quién los ve y cómo pedir que se borren.
   - El medio de pago: alias o link de pago por monto.
-  - Una **planilla de registro** por dueño: canal, conoce alternativa gratis (sí/no), unidades que tiene, fecha de la oferta, si respondió, si mandó contratos (cuántas unidades, con o sin datos del inquilino), si pagó (cuántas unidades, monto), en qué paso se cortó y qué dijo para cortarse (textual).
+  - Una **planilla de registro** por dueño: canal, conoce alternativa gratis (sí/no), unidades que tiene, fecha de la oferta, si respondió, si mandó los datos de ajuste (cuántas unidades, completos o no), si pagó (cuántas unidades, monto), en qué paso se cortó y qué dijo para cortarse (textual).
   - Se deja afuera a propósito: landing, app, formulario, bot, automatización del cálculo. Nada de eso lo observa este test.
   - Antes de cobrar, resolver cómo se factura si alguien pide comprobante.
-- **Material:** [materials/t1-asistente-whatsapp/](materials/t1-asistente-whatsapp/) (2026-12-14): [mensajes por WhatsApp](materials/t1-asistente-whatsapp/mensajes-whatsapp.md) (pregunta del ancla, oferta, nota de datos personales, recordatorio y contacto directo para completar los 10) y [planilla de registro](materials/t1-asistente-whatsapp/planilla-registro.md) ([CSV](materials/t1-asistente-whatsapp/planilla-registro.csv)). Antes de la primera oferta: completar el alias o link de pago, dónde se guardan los contratos y en cuántos días se borran, y resolver la facturación.
+- **Material:** [materials/t1-asistente-whatsapp/](materials/t1-asistente-whatsapp/) (2026-12-14): [mensajes por WhatsApp](materials/t1-asistente-whatsapp/mensajes-whatsapp.md) (pregunta del ancla, oferta, nota de datos personales, recordatorio y contacto directo para completar los 10) y [planilla de registro](materials/t1-asistente-whatsapp/planilla-registro.md) ([CSV](materials/t1-asistente-whatsapp/planilla-registro.csv)). Antes de la primera oferta: completar el alias o link de pago, dónde se guardan los datos y en cuántos días se borran, y resolver la facturación.
 - **Duration:** 7 días corridos por dueño desde que recibe la oferta. La ronda se cierra cuando el último dueño cumple sus 7 días.
-- **Signal and threshold:** cuántos de los dueños que recibieron la oferta, dentro de los 7 días, **mandan las fotos de al menos un contrato completo (con los datos del inquilino) y pagan el primer mes de esa unidad**. Quien manda contratos sin pagar, o promete que "la semana que viene", no cuenta. El umbral se lee sobre todos los dueños que recibieron la oferta, no sobre los que respondieron.
+- **Signal and threshold:** cuántos de los dueños que recibieron la oferta, dentro de los 7 días, **mandan los datos de ajuste completos (cláusula, fecha y monto actual) de al menos una unidad y pagan el primer mes de esa unidad**. Quien manda datos sin pagar, o promete que "la semana que viene", no cuenta. El umbral se lee sobre todos los dueños que recibieron la oferta, no sobre los que respondieron.
   - **Pasa:** 30% o más (3 o más de cada 10).
   - **Falla:** 10% o menos (1 o ninguno de cada 10).
   - **Zona media:** más de 10% y menos de 30%.
@@ -48,8 +49,8 @@ Se testea A3 (`asistente-whatsapp`), la alternativa elegida el 2026-12-12. No ha
   - **continue** si pasa, y también pasa sin contar a los dueños de la red personal. Si el 30% depende de la red personal, el resultado es `inconclusive` y se repite con dueños de fuera de la red.
   - **discard** si falla: A3 se descarta en esta forma y la creencia 9 se propone como `weakened`.
   - **change** en la zona media. Se repite con una sola variante, elegida según el paso donde se cortaron más dueños:
-    - Si respondieron con interés pero no mandaron los contratos, se repite con un pedido más chico: solo el aviso del aumento, sin datos del inquilino (la cláusula de ajuste, la fecha de inicio y el monto actual).
-    - Si mandaron los contratos pero no pagaron, se repite con otro precio: 1,5% del alquiler.
+    - Si respondieron con interés pero no mandaron los datos, no hay un pedido más chico para probar: T2 cambia una sola cosa, elegida según lo que dijeron al cortarse (textual).
+    - Si mandaron los datos pero no pagaron, se repite con otro precio: 1,5% del alquiler.
     - Si la mayoría ni respondió, o hay empate, se repite con otro precio (1,5%).
     - La variante nueva es otra versión de A3 y lleva su propio test (T2), con el mismo umbral.
 - **Expected provenance:** real. Ensayar los mensajes con un compañero o con la persona sintética sirve para pulirlos, pero es `synthetic`: no cuenta para el umbral ni anota creencias.

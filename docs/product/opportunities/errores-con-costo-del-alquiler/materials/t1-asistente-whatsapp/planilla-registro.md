@@ -23,16 +23,16 @@ Una fila por dueño que recibe la oferta. La planilla es [planilla-registro.csv]
 | `respondio` | Contestó la oferta, lo que sea | sí · no |
 | `fecha_respuesta` | Primera respuesta a la oferta | fecha |
 | `recordatorio_fecha` | Si se mandó el recordatorio (día 3 o 4) | fecha · — |
-| `mando_contratos` | Mandó fotos de algún contrato dentro del plazo | sí · no |
-| `unidades_con_contrato` | De cuántas unidades | número |
-| `con_datos_inquilino` | Los contratos que mandó están completos, con los datos del inquilino | todos · algunos · ninguno |
-| `fecha_contratos` | Cuándo los mandó | fecha |
+| `mando_datos` | Mandó datos de ajuste de alguna unidad dentro del plazo | sí · no |
+| `unidades_con_datos` | De cuántas unidades | número |
+| `datos_completos` | De las unidades que mandó, cuántas traen cláusula, fecha y monto actual | todos · algunos · ninguno |
+| `fecha_datos` | Cuándo los mandó | fecha |
 | `pago` | Pagó el primer mes dentro del plazo | sí · no |
 | `unidades_pagas` | Cuántas unidades pagó | número |
 | `monto_pagado` | Total transferido | $ |
 | `fecha_pago` | Cuándo entró el pago | fecha |
-| `cuenta_para_umbral` | **Al menos un contrato completo con datos del inquilino y el primer mes de esa unidad pagado, las dos cosas antes de `fecha_limite`.** Una promesa ("la semana que viene") no cuenta. | sí · no |
-| `paso_corte` | Dónde se cortó | no-respondió · respondió-sin-interés · interés-sin-contratos · contratos-sin-pago · completó |
+| `cuenta_para_umbral` | **Al menos una unidad con cláusula, fecha y monto actual, y el primer mes de esa unidad pagado, las dos cosas antes de `fecha_limite`.** Una promesa ("la semana que viene") no cuenta. | sí · no |
+| `paso_corte` | Dónde se cortó | no-respondió · respondió-sin-interés · interés-sin-datos · datos-sin-pago · completó |
 | `motivo_textual` | Lo que dijo para cortarse, tal cual | texto |
 | `minutos_alta_por_unidad` | Solo si completó: minutos que llevó dar de alta cada unidad | número |
 | `notas` | Cualquier otra cosa | texto |
