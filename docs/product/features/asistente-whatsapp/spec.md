@@ -102,6 +102,8 @@ Probado en: docs/product/opportunities/errores-con-costo-del-alquiler/solution-t
 
 El diseño de T1 preveía spec recién después de que pasara y de un piloto de 3 meses. Esta spec se adelanta a eso: si T1 da `discard` o `change`, hay que revisarla.
 
+Métricas: docs/product/features/asistente-whatsapp/metrics.md (nivel 1)
+
 ## Decisiones de diseño
 
 **Sin datos del inquilino (decidido el 2026-12-20).** El servicio pide la cláusula de ajuste, la fecha de inicio o del último ajuste y el monto actual. Para la cuenta no hace falta el DNI ni el contrato, y pedir menos reduce los datos personales a cuidar (Ley 25.326). La pregunta surgió del ensayo; la respuesta no se apoya en él como evidencia.

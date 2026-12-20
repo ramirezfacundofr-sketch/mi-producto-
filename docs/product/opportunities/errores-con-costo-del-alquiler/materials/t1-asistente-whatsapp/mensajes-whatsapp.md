@@ -9,7 +9,7 @@ Lo que va entre `{llaves}` se completa antes de mandar. Antes de la primera ofer
 - [ ] `{nombre}`, `{empresa o monotributo}`, `{cómo se factura}` de la nota de datos completos (agregados después del ensayo del 2026-12-14).
 - [ ] Definida la respuesta para cuando el índice sale tarde (ver Respuestas preparadas).
 
-Orden: **0 → 1 + 2 juntos → (3 solo si hace falta)**. Cada paso se anota en la [planilla](planilla-registro.md).
+Orden: **0 → 1 + 2 juntos → (3 solo si hace falta) → 4 a quien completó datos y pago**. Cada paso se anota en la [planilla](planilla-registro.md).
 
 ---
 
@@ -45,7 +45,7 @@ Se anota la respuesta tal cual (sí / no / no contestó) y se manda la oferta cu
 **Si no se sabe cuánto cobra**, la línea del precio va así:
 > Cuesta el 2,5% del alquiler, por unidad y por mes: con un alquiler de $600.000, son $15.000 por mes por unidad.
 
-`{fecha límite}` = fecha de envío + 7 días corridos.
+`{fecha límite}` = fecha de envío + 7 días corridos. Ese día cuenta completo.
 
 ---
 
@@ -67,6 +67,24 @@ Se anota la respuesta tal cual (sí / no / no contestó) y se manda la oferta cu
 Solo a quien no hizo nada: no contestó la oferta, no mandó datos y no pagó. A quien contestó, mandó algo o dijo que no, no se le manda. No hay un segundo recordatorio.
 
 > Hola {nombre}! Último mensaje sobre esto, prometido: lo de los aumentos y los pagos sigue en pie hasta el {fecha límite}. Si no es para vos, todo bien 🙂
+
+---
+
+## 4. Resumen del alta (solo a quien mandó los datos completos y pagó)
+
+Se manda dentro de las 24 horas de tener las dos cosas, **nunca antes del pago**, para no cambiar lo que mide T1. Solo van las unidades completas y pagas.
+
+> Listo {nombre}, recibí el pago y los datos. Así quedó cargado:
+>
+> {Unidad 1}
+> • Índice: {índice}
+> • Se ajusta cada: {frecuencia}
+> • Alquiler actual: ${monto actual}
+> • Próximo aumento: {fecha}
+>
+> ¿Está bien así o hay que corregir algo?
+
+Se repite el bloque por cada unidad, con el nombre que le puso el dueño. En la planilla, `fecha_resumen` y `resultado_resumen`: tiene 72 horas para contestar. Si no contesta, queda `no-confirmó`; se le puede volver a preguntar, porque hace falta su confirmación antes del primer aviso, pero ese valor no se cambia. No se le pregunta qué le pareció.
 
 ---
 

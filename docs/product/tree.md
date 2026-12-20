@@ -1,5 +1,5 @@
 # Alquileres en orden — árbol de producto
-generated: 2026-12-20 10:33 · rebuilt from the files, never edited by hand
+generated: 2026-12-20 11:32 · rebuilt from the files, never edited by hand
 
 **Resultado:** unidades pagas activas a los 3 meses
 
@@ -10,7 +10,7 @@ generated: 2026-12-20 10:33 · rebuilt from the files, never edited by hand
   - Soluciones: 5 comparadas · `chosen`: asistente-whatsapp (para testear) · 2 parked · 2 discarded · [solutions](opportunities/errores-con-costo-del-alquiler/solutions.md)
   - Tests: 1 ready (T1 asistente-whatsapp; ensayado con un rol synthetic, ronda real pendiente) · [solution-tests](opportunities/errores-con-costo-del-alquiler/solution-tests.md) (siguiente: completar las llaves de los mensajes, correr T1 con dueños reales, después /analyze-solution-tests)
   - Features:
-    - **Asistente de alquileres por WhatsApp** · exposure plan · [spec](features/asistente-whatsapp/spec.md) · [exposure plan](features/asistente-whatsapp/exposure-plan.md)
+    - **Asistente de alquileres por WhatsApp** · exposure plan · [spec](features/asistente-whatsapp/spec.md) · [exposure plan](features/asistente-whatsapp/exposure-plan.md) · [metrics](features/asistente-whatsapp/metrics.md) (nivel 1, `designed`)
 
 ## Lo que muestra el árbol
 

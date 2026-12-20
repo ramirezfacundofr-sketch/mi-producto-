@@ -14,6 +14,7 @@ Se testea A3 (`asistente-whatsapp`), la alternativa elegida el 2026-12-12. No ha
 - **Test status:** ready
 - **Designed:** 2026-12-14
 - **Revised:** 2026-12-20, antes de la ronda real: el pedido ya no incluye el contrato ni datos del inquilino. No invalida ningún resultado, porque todavía no hay ninguno con dueños reales.
+- **Revised:** 2026-12-20, también antes de la ronda real: el día límite cuenta completo y la regla de la zona media cubre los datos incompletos, el pago sin datos completos y a quien respondió sin interés. La señal y los umbrales no cambian. Las métricas del nivel están en [metrics.md](../../features/asistente-whatsapp/metrics.md).
 - **Belief under test:** "Los propietarios con 2 a 5 unidades en Argentina que administran solos le mandan a un servicio por WhatsApp los datos de ajuste de sus unidades (cláusula de ajuste, fecha y monto actual) para que les calcule y avise cada aumento." (creencia 9 de `docs/product/overview.md`). El pago del primer mes es el compromiso que hace que mandar los datos cuente como señal. No se testea el precio por separado (creencias 4 y 11). Por eso se registra en qué paso se corta cada dueño: así un resultado intermedio dice qué cambiar.
 - **Risk:** [value]
 - **Test type:** concierge
@@ -38,7 +39,7 @@ Se testea A3 (`asistente-whatsapp`), la alternativa elegida el 2026-12-12. No ha
   - Se deja afuera a propósito: landing, app, formulario, bot, automatización del cálculo. Nada de eso lo observa este test.
   - Antes de cobrar, resolver cómo se factura si alguien pide comprobante.
 - **Material:** [materials/t1-asistente-whatsapp/](materials/t1-asistente-whatsapp/) (2026-12-14): [mensajes por WhatsApp](materials/t1-asistente-whatsapp/mensajes-whatsapp.md) (pregunta del ancla, oferta, nota de datos personales, recordatorio y contacto directo para completar los 10) y [planilla de registro](materials/t1-asistente-whatsapp/planilla-registro.md) ([CSV](materials/t1-asistente-whatsapp/planilla-registro.csv)). Antes de la primera oferta: completar el alias o link de pago, dónde se guardan los datos y en cuántos días se borran, y resolver la facturación.
-- **Duration:** 7 días corridos por dueño desde que recibe la oferta. La ronda se cierra cuando el último dueño cumple sus 7 días.
+- **Duration:** 7 días corridos por dueño desde que recibe la oferta. El día límite (fecha de la oferta + 7) cuenta completo. La ronda se cierra cuando el último dueño cumple sus 7 días.
 - **Signal and threshold:** cuántos de los dueños que recibieron la oferta, dentro de los 7 días, **mandan los datos de ajuste completos (cláusula, fecha y monto actual) de al menos una unidad y pagan el primer mes de esa unidad**. Quien manda datos sin pagar, o promete que "la semana que viene", no cuenta. El umbral se lee sobre todos los dueños que recibieron la oferta, no sobre los que respondieron.
   - **Pasa:** 30% o más (3 o más de cada 10).
   - **Falla:** 10% o menos (1 o ninguno de cada 10).
@@ -49,8 +50,9 @@ Se testea A3 (`asistente-whatsapp`), la alternativa elegida el 2026-12-12. No ha
   - **continue** si pasa, y también pasa sin contar a los dueños de la red personal. Si el 30% depende de la red personal, el resultado es `inconclusive` y se repite con dueños de fuera de la red.
   - **discard** si falla: A3 se descarta en esta forma y la creencia 9 se propone como `weakened`.
   - **change** en la zona media. Se repite con una sola variante, elegida según el paso donde se cortaron más dueños:
-    - Si respondieron con interés pero no mandaron los datos, no hay un pedido más chico para probar: T2 cambia una sola cosa, elegida según lo que dijeron al cortarse (textual).
-    - Si mandaron los datos pero no pagaron, se repite con otro precio: 1,5% del alquiler.
+    - Si respondieron con interés pero no mandaron los datos (incluye a quien los mandó incompletos y a quien pagó sin completarlos), no hay un pedido más chico para probar: T2 cambia una sola cosa, elegida según lo que dijeron al cortarse (textual).
+    - Si respondieron sin interés, T2 también cambia una sola cosa, elegida según lo que dijeron (textual).
+    - Si mandaron los datos completos pero no pagaron, se repite con otro precio: 1,5% del alquiler.
     - Si la mayoría ni respondió, o hay empate, se repite con otro precio (1,5%).
     - La variante nueva es otra versión de A3 y lleva su propio test (T2), con el mismo umbral.
 - **Expected provenance:** real. Ensayar los mensajes con un compañero o con la persona sintética sirve para pulirlos, pero es `synthetic`: no cuenta para el umbral ni anota creencias.

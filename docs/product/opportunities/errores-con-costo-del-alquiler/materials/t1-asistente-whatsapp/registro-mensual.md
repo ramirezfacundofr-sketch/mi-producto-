@@ -21,7 +21,7 @@ La [planilla de T1](planilla-registro.md) sigue aparte: ahí van la oferta, el p
 | `id_unidad` | Código de la unidad, sin dirección | D01-U1, D01-U2… |
 | `red_personal` | Se copia de la planilla de T1 | sí · no |
 | `mes` | Mes del servicio para ese dueño, contado desde su alta | 1 · 2 · 3 · 4 |
-| `periodo_desde` | Primer día de ese mes. En el mes 1 es la fecha de alta: el día en que el dueño confirma el resumen | fecha |
+| `periodo_desde` | Primer día de ese mes. En el mes 1 es la fecha de alta: el día en que el dueño confirma el resumen. Si no lo confirma en 72 horas (`resultado_resumen = no-confirmó` en la planilla de T1), es la fecha del pago, y no se cambia aunque confirme después | fecha |
 | `pago_servicio` | Pagó el servicio de esa unidad para ese mes, hasta 7 días después de `periodo_desde`. En el mes 1 es el pago de T1 | sí · no |
 | `fecha_pago_servicio` | Cuándo entró ese pago | fecha · — |
 | `aumento_previo` | Solo en el mes 1: si el último aumento anterior al servicio se aplicó en fecha. Se pregunta después del pago | en-fecha · tarde · no-sabe · no-hubo |
